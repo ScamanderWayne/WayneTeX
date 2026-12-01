@@ -1,0 +1,245 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Příprava na listopadový test}
+
+\begin{multicols}{2}
+
+\qaw{Teoretické základy a vzorce}{
+\textbl{1. Teorie spotřebitele (Optimum spotřebitele)}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Linie rozpočtu (BL):} $I = P_X \cdot X + P_Y \cdot Y$
+    \item \textbf{Sklon BL:} $|\text{sklon}| = \frac{P_X}{P_Y}$
+    \item \textbf{Optimum spotřebitele:} $MRS_E = \frac{MU_X}{MU_Y} = \frac{P_X}{P_Y}$
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Nákladové funkce v krátkém období}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Celkové náklady:} $STC = FC + VC(Q)$
+    \item \textbf{Průměrné náklady:} $AC = \frac{TC}{Q} = AFC + AVC = \frac{FC}{Q} + \frac{VC}{Q}$
+    \item \textbf{Mezní náklady:} $MC = \frac{dTC}{dQ} = \frac{dVC}{dQ}$
+\end{itemize}
+\vspace{0.5em}
+\textbl{3. Dokonalá konkurence (DK)}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Podmínka optima firmy:} $P = MR = MC$
+    \item \textbf{Celkový příjem:} $TR = P \cdot Q$, \quad \textbf{Průměrný:} $AR = P$
+    \item \textbf{Zisk:} $\pi = TR - TC = (P - AC) \cdot Q$
+    \item \textbf{Bod ukončení činnosti (krátké období):} $P = \min AVC$
+\end{itemize}
+}
+\columnbreak
+\qaw{Tržní struktury a elastikace}{
+\textbl{4. Porovnání Monopol vs. Dokonalá konkurence}
+\begin{itemize}[leftmargin=1.5em]
+    \item Monopol má tržní sílu a volí cenu nad $MC$.
+    \item Ve srovnání s DK monopol vyrábí \texthl{méně množství za vyšší cenu}.
+\end{itemize}
+\vspace{0.5em}
+\textbl{5. Cenová elasticita poptávky ($e_{PD}$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Dokonale neelastická poptávka:} Vertikální křivka ($e_{PD} = 0$). Změna ceny nemá vliv na požadované množství.
+    \item \textbf{Křížová elasticita ($e_{XY}$):} 
+    \begin{itemize}
+        \item Substituty: $e_{XY} > 0$ (kladná hodnota).
+        \item Komplementy: $e_{XY} < 0$ (záporná hodnota).
+    \end{itemize}
+\end{itemize}
+}
+\end{multicols}
+\wbreak
+\begin{multicols}{2}
+\qaw{Příklad 1: Linie rozpočtu a indiferenční křivka}{
+Zadáno: Průsečík s osou $X = 50$, průsečík s osou $Y = 40$, $P_X = 40\text{ Kč}$.
+\begin{enumerate}[label=\alph*),leftmargin=1.5em]
+    \item \textbf{Důchod spotřebitele ($I$):}\\
+    $I = X_{\max} \cdot P_X = 50 \cdot 40 = \texthl{2000\text{ Kč}}$
+    \item \textbf{Cena statku Y ($P_Y$):}\\
+    $P_Y = \frac{I}{Y_{\max}} = \frac{2000}{40} = \texthl{50\text{ Kč}}$
+    \item \textbf{MRS v bodě rovnováhy:}\\
+    $MRS = \frac{P_X}{P_Y} = \frac{40}{50} = \texthl{0{,}8}$
+    \item \textbf{Rovnice linie rozpočtu:}\\
+    $2000 = 40X + 50Y \quad \implies \quad \texthl{Y = 40 - 0{,}8X}$
+    \item \textbf{Rovnice při poklesu důchodu na polovinu ($I=1000$):}\\
+    $1000 = 40X + 50Y \quad \implies \quad \texthl{Y = 20 - 0{,}8X}$
+\end{enumerate}
+}
+\columnbreak
+\qaw{Graf 1: Linie rozpočtu a indiferenční křivka}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.45\textwidth,
+    height=55mm,
+    axis lines=middle,
+    xlabel={$X$},
+    ylabel={$Y$},
+    xmin=0, xmax=60,
+    ymin=0, ymax=50,
+    ticks=none,
+    enlargelimits=false
+]
+    % Původní BL
+    \addplot[domain=0:50, thick, color=blue] {40 - 0.8*x};
+    % Posunutá BL (poloviční důchod)
+    \addplot[domain=0:25, dashed, color=blue!60] {20 - 0.8*x};
+    % Indiferenční křivka
+    \addplot[domain=8:45, thick, color=red, samples=50] {120/(x+5) + 12};
+    % Průsečíky a optimum
+    \node[left] at (axis cs:0,40) {$40$};
+    \node[below] at (axis cs:50,0) {$50$};
+    \node[left] at (axis cs:0,20) {$20$};
+    \node[below] at (axis cs:25,0) {$25$};
+    \node[circle, fill, inner sep=1.2pt, label={above right:$E$}] at (axis cs:22.5,16) {};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+}
+\end{multicols}
+\wbreak
+\begin{multicols}{2}
+\qaw{Příklad 2: Analýza nákladové funkce}{
+Zadáno: $STC = 8000 + 30Q - 12Q^2 + 2Q^3$
+\begin{enumerate}[label=\alph*),leftmargin=1.5em]
+    \item \textbf{$FC$ pro $Q=50$:} $FC$ nezávisí na $Q \implies \texthl{8000\text{ Kč}}$
+    \item \textbf{$FC$ pro $Q=100$:} Stále stejně $\implies \texthl{8000\text{ Kč}}$
+    \item \textbf{$AFC$ pro $Q=10$:} $AFC = \frac{8000}{10} = \texthl{800\text{ Kč/ks}}$
+    \item \textbf{$AFC$ pro $Q=20$:} $AFC = \frac{8000}{20} = \texthl{400\text{ Kč/ks}}$
+    \item \textbf{$MC$ na 3. jednotku ($Q=3$):}\\
+    $MC = \frac{dSTC}{dQ} = 30 - 24Q + 6Q^2$\\
+    $MC(3) = 30 - 24(3) + 6(3^2) = 30 - 72 + 54 = \texthl{12\text{ Kč}}$
+    \item \textbf{$VC$ pro $Q=10$:}\\
+    $VC(10) = 30(10) - 12(10^2) + 2(10^3) = 300 - 1200 + 2000 = \texthl{1100\text{ Kč}}$
+    \item \textbf{$AVC$ pro $Q=10$:}\\
+    $AVC(10) = \frac{VC}{10} = \frac{1100}{10} = \texthl{110\text{ Kč/ks}}$
+\end{enumerate}
+}
+\columnbreak
+\qaw{Příklad 3 a 4: Výpočty firmy a zisk}{
+\textbl{Příklad 3 (Firma v DK):}
+Zadáno: $TR = 20000$, $MC = 20$, $AC = 10$.
+\begin{itemize}[leftmargin=1.5em]
+    \item V DK platí: $P = MC = 20\text{ Kč}$.
+    \item a) Produkce: $Q = \frac{TR}{P} = \frac{20000}{20} = \texthl{1000\text{ ks}}$
+    \item b) Zisk: $\pi = TR - AC \cdot Q = 20000 - 10 \cdot 1000 = \texthl{10000\text{ Kč}}$
+\end{itemize}
+\vspace{0.8em}
+\textbl{Příklad 4 (Maximalizace zisku):}
+Zadáno: $TR = 100Q - 4Q^2$, $AC = Q + 10$.
+\begin{enumerate}[leftmargin=1.5em]
+    \item $TC = AC \cdot Q = Q^2 + 10Q$
+    \item $MR = TR' = 100 - 8Q$
+    \item $MC = TC' = 2Q + 10$
+    \item Podmínka optima $MR = MC$:
+    $$100 - 8Q = 2Q + 10 \implies 90 = 10Q \implies Q = 9$$
+    \item Celkový max. zisk při $Q=9$:
+    $$TR(9) = 100(9) - 4(9^2) = 576$$
+    $$TC(9) = 9^2 + 10(9) = 171$$
+    $$\pi = 576 - 171 = \texthl{405\text{ Kč}}$$
+\end{enumerate}
+}
+\end{multicols}
+\wbreak
+\begin{multicols}{2}
+\qaw{Graf 2: Firma v DK dosahující ztráty}{
+V krátkém období může firma vyrábět se ztrátou, pokrývá-li cena alespoň $AVC$ ($P > \min AVC$, ale $P < AC$).
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.45\textwidth,
+    height=55mm,
+    axis lines=middle,
+    xlabel={$Q$},
+    ylabel={$P, C$},
+    xmin=0, xmax=10,
+    ymin=0, ymax=10,
+    ticks=none,
+    enlargelimits=false
+]
+    % Křivka poptávky P = MR = AR
+    \addplot[domain=0:9, thick, color=blue] {4};
+    \node[above] at (axis cs:8.5,4) {$P=MR=AR$};
+    % Křivka MC
+    \addplot[domain=1:8, thick, color=red] {0.3*(x-4)^2 + 2};
+    \node[right] at (axis cs:7.5,6) {$MC$};
+    % Křivka AC
+    \addplot[domain=1.5:8.5, thick, color=black] {0.3*(x-4.5)^2 + 5};
+    \node[right] at (axis cs:8,8) {$AC$};
+    % Bod optima P=MC
+    \node[circle, fill, inner sep=1.2pt] at (axis cs:4.6, 2.1) {};    
+    % Zvýraznění ztráty
+    \draw[fill=red!20, opacity=0.5] (axis cs:0,2.1) rectangle (axis cs:4.6,5.0);
+    \node at (axis cs:2.3, 3.5) {\small Ztráta};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+}
+\columnbreak
+\qaw{Graf 3: Izokvanta, Izokosta a Optimum}{
+\textbl{Izokvanta:} Kombinace $L$ a $K$ vyrábějící stejný výstup.
+\textbl{Izokosta:} Kombinace $L$ a $K$ s rovnými celkovými náklady.
+\textbl{Optimum:} Bod dotyku, kde $MRTS = \frac{MPP_L}{MPP_K} = \frac{w}{r}$.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.45\textwidth,
+    height=55mm,
+    axis lines=middle,
+    xlabel={$L$},
+    ylabel={$K$},
+    xmin=0, xmax=10,
+    ymin=0, ymax=10,
+    ticks=none,
+    enlargelimits=false
+]
+    % Izokosta
+    \addplot[domain=0:8, thick, color=blue] {8 - x};
+    \node[above right] at (axis cs:6,2) {$I$};
+    % Izokvanta
+    \addplot[domain=1:8, thick, color=red, samples=50] {16/x};
+    \node[above right] at (axis cs:5,3.2) {$Q_1$};
+    % Optimum
+    \node[circle, fill, inner sep=1.2pt, label={above right:$E$}] at (axis cs:4,4) {};
+    \draw[dashed] (axis cs:4,0) -- (axis cs:4,4) -- (axis cs:0,4);
+    \node[below] at (axis cs:4,0) {$L^*$};
+    \node[left] at (axis cs:0,4) {$K^*$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+}
+\end{multicols}
+\wbreak
+\begin{multicols}{2}
+\qaw{Vyřešené testové otázky (7–11)}{
+\begin{enumerate}[start=7,label=\textbf{\arabic*.}]
+    \item \textbf{Monopol oproti dokonalé konkurenci vyrábí:}
+    \begin{itemize}[leftmargin=1em]
+        \item[\textbf{f)}] \texthl{Méně a za vyšší cenu.}
+    \end{itemize}
+    \item \textbf{Firma prodala 200 ks při ceně 40 Kč/ks. Jaký je průměrný příjem ($AR$)?}
+    \begin{itemize}[leftmargin=1em]
+        \item[\textbf{c)}] \texthl{40 Kč} (platí $AR = \frac{TR}{Q} = \frac{P \cdot Q}{Q} = P$).
+    \end{itemize}
+    \item \textbf{Vztah nákladových funkcí:}
+    \begin{itemize}[leftmargin=1em]
+        \item[\textbf{e)}] \texthl{Křivka průměrných nákladů ($AC$) leží nad křivkou průměrných variabilních nákladů ($AVC$).}\\
+        *(Platí $AC = AVC + AFC$, přičemž $AFC > 0$).*
+    \end{itemize}
+\end{enumerate}
+}
+\columnbreak
+\qaw{Pokračování testových otázek}{
+\begin{enumerate}[start=10,label=\textbf{\arabic*.}]
+    \item \textbf{Vertikální křivka poptávky je dokonale:}
+    \begin{itemize}[leftmargin=1em]
+        \item[\textbf{b)}] \texthl{neelastická} ($e_{PD} = 0$). Poptávané množství nereaguje na změnu ceny.
+    \end{itemize}
+    \item \textbf{Křížová cenová elasticita substitutů (Čaj a káva):}
+    \begin{itemize}[leftmargin=1em]
+        \item[\textbf{b)}] \texthl{1{,}5} (u substitutů je křížová elasticita vždy kladná, $e_{XY} > 0$).
+    \end{itemize}
+\end{enumerate}
+}
+\end{multicols}
+\wpage
+\end{document}

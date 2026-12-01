@@ -1,0 +1,75 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Funkce}
+\begin{multicols}{2}
+\qaw{Vlastnosti a definiční obor funkce}{
+Předpis funkce:
+$$f(x) = \frac{\cos x}{1 - x^2}$$
+Definiční obor:
+$$D_f = (-\infty, -1) \cup (-1, 1) \cup (1, \infty)$$
+Parita funkce:
+$$f(-x) = \frac{\cos(-x)}{1 - (-x)^2} = \frac{\cos x}{1 - x^2} = f(x)$$
+Funkce je \texthl{sudá}.
+}
+\columnbreak
+\qaw{Hledání inverzní funkce}{
+Předpis funkce:
+$$f\colon y = \sqrt{e^{-(1+x)}-1}$$
+Inverzní funkce:
+$$
+\begin{array}{l @{\qquad} r @{} c @{} l}
+    f^{-1}\colon & y^2 &=& e^{-(1+x)}-1 \\
+    f^{-1}\colon & y^2+1 &=& e^{-(1+x)} \\
+    f^{-1}\colon & \ln(y^2+1) &=& -1-x \\
+    f^{-1}\colon & -1-\ln(y^2+1) &=& x \\
+    f^{-1}\colon & y &=& -1-\ln(x^2+1)
+\end{array}
+$$
+Definiční obory:
+$$D_f = (-\infty, -1\rangle$$
+$$D_{f^{-1}} = \langle0, \infty)$$
+}
+\end{multicols}
+\begin{multicols}{2}
+\qaw{Vlastnosti a definiční obor funkce}{
+Předpis funkce:
+$$F: y=\ln(x-2)^3-1$$
+Funkce je složena z:
+$$
+f: y=x-1;\\
+g: y=x^3;\\
+h: y=\ln(x);\\
+i: y=x-2
+$$
+Definiční obor:
+$$D_f = (2; \infty)$$
+Funkce je prostá\\
+Inverzní funkce:
+$$
+\begin{array}{l @{\qquad} r @{} c @{} l}
+	f^{-1}\colon & y &=& \ln(x-2)^3-1\\
+	f^{-1}\colon & y+1 &=& \ln(x-2)^3\\
+	f^{-1}\colon & \frac{y+1}{3} &=& \ln(x-2)\\
+	f^{-1}\colon & e^{\frac{y+1}{3}} &=& x-2\\
+	f^{-1}\colon & e^{\frac{y+1}{3}}+2 &=& x
+\end{array}
+$$
+Inverzní funkce tedy zní:
+$$f^{-1}: y=e^{\frac{x+1}{3}}+2$$
+$$D_{f^{-1}} = (-\infty; \infty)$$
+}
+\columnbreak
+\qaw{Hledání inverzní funkce}{
+Předpis funkce:
+$$f: y=x^5-2x^3$$
+Definiční obor:
+$$D_f = (-\infty;\infty)$$
+Upravte předpis pro $f(-x)$:
+$$f(-x) = -x^5+2x^3$$
+$$f(-x) = -(x^5-2x^3)$$
+Funkce je lichá
+}
+\end{multicols}
+\wpage
+\end{document}
