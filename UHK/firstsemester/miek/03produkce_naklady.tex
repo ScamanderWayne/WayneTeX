@@ -1,0 +1,184 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Teorie výroby a nákladové funkce}
+
+\begin{multicols}{2}
+\qaw{Produkční funkce a výnosy z rozsahu}{
+\textbl{1. Produkční funkce}
+\begin{itemize}[leftmargin=1.5em]
+    \item Vyjadřuje technický vztah mezi vstupy ($L, K$) a výstupem ($Q$):
+    \[ Q = f(L, K) \]
+    \item \textbf{Krátké období:} Alespoň jeden vstup je fixní (zpravidla $K$), variabilní je $L$.
+    \item \textbf{Dlouhé období:} Všechny vstupy jsou variabilní.
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Celkový, průměrný a mezní produkt}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Celkový produkt ($TP$ / $Q$):} Celkový objem produkce.
+    \item \textbf{Mezní produkt ($MP_L$):} $MP_L = \frac{\partial Q}{\partial L}$
+    \item \textbf{Průměrný produkt ($AP_L$):} $AP_L = \frac{Q}{L}$
+\end{itemize}
+\vspace{0.5em}
+\textbl{3. Zákon klesajících mezních výnosů}
+\begin{itemize}[leftmargin=1.5em]
+    \item S rostoucím množstvím jednoho variabilního vstupu (při neměnných ostatních) začne po jisté době mezní produkt tohoto vstupu klesat.
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Produktové křivky}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$L$}, ylabel={$Q$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    \addplot[wprimary, domain=0:9, samples=50] {-0.15*x^3 + 1.2*x^2};
+    \node[right, font=\tiny] at (axis cs:7.5,6) {$TP$};
+    \addplot[wsecondary, domain=0.5:9, samples=50] {-0.3*x^2 + 2.4*x};
+    \node[right, font=\tiny] at (axis cs:7.5,1.5) {$MP_L$};
+    \addplot[wtertiary, domain=0.5:9, samples=50] {-0.15*x^2 + 1.2*x};
+    \node[right, font=\tiny] at (axis cs:7.5,3.5) {$AP_L$};
+    \addplot[wpoint] coordinates {(4, 6.4)};
+    \node[above, font=\tiny] at (axis cs:4,6.4) {$MP_L=AP_L$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item $MP_L$ protíná $AP_L$ v maximu $AP_L$
+    \item $TP$ má maximum, když $MP_L = 0$
+    \item Zákon klesajících výnosů = $MP_L$ klesá
+\end{itemize}
+\vspace{0.5em}
+\textbl{4. Výnosy z rozsahu (Returns to Scale)}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Konstantní:} $x\%$ vstupů $\to$ $x\%$ výstupu.
+    \item \textbf{Rostoucí:} $x\%$ vstupů $\to$ \texthl{více} než $x\%$ výstupu (úspory z rozsahu).
+    \item \textbf{Klesající:} $x\%$ vstupů $\to$ \texthl{méně} než $x\%$ výstupu.
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Nákladové funkce v krátkém období}{
+\textbl{5. Celkové náklady ($TC$ / $STC$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item $STC = FC + VC(Q)$
+    \item \textbf{Fixní náklady ($FC$):} Nezávislé na objemu produkce (nájem, pojištění).
+    \item \textbf{Variabilní náklady ($VC$):} Závislé na $Q$ (suroviny, mzdy).
+\end{itemize}
+\vspace{0.5em}
+\textbl{6. Průměrné a mezní náklady}
+\begin{itemize}[leftmargin=1.5em]
+    \item $AC = ATC = \frac{TC}{Q} = AFC + AVC$
+    \item $AFC = \frac{FC}{Q}$ (klesající s $Q$)
+    \item $AVC = \frac{VC}{Q}$
+    \item $MC = \frac{dTC}{dQ} = \frac{dVC}{dQ}$
+\end{itemize}
+\vspace{0.5em}
+\textbl{7. Vztahy mezi křivkami}
+\begin{itemize}[leftmargin=1.5em]
+    \item $MC$ protíná $AVC$ a $AC$ v jejich \texthl{minimech}.
+    \item $AC = AVC + AFC$ $\implies$ $AC$ leží vždy \texthl{nad} $AVC$.
+    \item S rostoucím $Q$ se $AC$ a $AVC$ sbližují (rozdíl = klesající $AFC$).
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Nákladové křivky}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$Kč/Q$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    \addplot[wprimary, domain=0.5:9, samples=50] {0.4*(x-3)^2 + 1.5};
+    \node[right, font=\tiny] at (axis cs:7.5,7) {$MC$};
+    \addplot[wsecondary, domain=1:9, samples=50] {0.2*(x-4.5)^2 + 3.5};
+    \node[right, font=\tiny] at (axis cs:8,5.5) {$AC$};
+    \addplot[wtertiary, domain=1:9, samples=50] {0.2*(x-4)^2 + 2.15};
+    \node[right, font=\tiny] at (axis cs:8.2,4) {$AVC$};
+    \addplot[wpoint] coordinates {(4, 2.15)};
+    \addplot[wpoint] coordinates {(5, 3.5)};
+    \draw[wtertiary] (axis cs:4,0) node[below, font=\tiny] {$\min AVC$} -- (axis cs:4,2.15);
+    \draw[wtertiary] (axis cs:5,0) node[below, font=\tiny] {$\min AC$} -- (axis cs:5,3.5);
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item $MC$ protíná $AVC$ a $AC$ v minimech
+    \item Vertikální vzdálenost $AC - AVC = AFC$
+    \item S rostoucím $Q$: $AFC \to 0$, $AC \approx AVC$
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Příklad 1: Analýza nákladové funkce}{
+Zadáno: $STC = 8000 + 30Q - 12Q^2 + 2Q^3$
+
+\textbf{a) Rozpad na $FC$ a $VC$:}
+\begin{itemize}[leftmargin=1.5em]
+    \item $FC = \texthl{8000}$ (absolutní člen)
+    \item $VC(Q) = 30Q - 12Q^2 + 2Q^3$
+\end{itemize}
+
+\textbf{b) Průměrné a mezní náklady:}
+\begin{align*}
+    AFC &= \frac{8000}{Q} \\
+    AVC &= 30 - 12Q + 2Q^2 \\
+    AC &= \frac{8000}{Q} + 30 - 12Q + 2Q^2 \\
+    MC &= \frac{dSTC}{dQ} = \texthl{30 - 24Q + 6Q^2}
+\end{align*}
+
+\textbf{c) Hodnoty pro $Q = 10$:}
+\begin{itemize}[leftmargin=1.5em]
+    \item $FC = 8000$ Kč
+    \item $VC(10) = 300 - 1200 + 2000 = \texthl{1100}$ Kč
+    \item $TC(10) = 9100$ Kč
+    \item $AFC(10) = 800$ Kč/ks
+    \item $AVC(10) = 110$ Kč/ks
+    \item $MC(10) = 30 - 240 + 600 = \texthl{390}$ Kč/ks
+\end{itemize}
+}
+\columnbreak
+\qaw{Příklad 2: Bod zvratu a bod ukončení činnosti}{
+\textbl{Bod zvratu (BEP):} $P = \min AC$
+\begin{itemize}[leftmargin=1.5em]
+    \item Firma dosahuje nulového ekonomického zisku.
+    \item Pokrývá explicitní i implicitní náklady.
+\end{itemize}
+
+\textbl{Bod ukončení činnosti (Shutdown):} $P = \min AVC$
+\begin{itemize}[leftmargin=1.5em]
+    \item Pokud $P < \min AVC$: firma zastaví výrobu (ztráta $> FC$).
+    \item Pokud $\min AVC < P < \min AC$: firma vyrábí se ztrátou, ale ztráta $< FC$.
+\end{itemize}
+
+\textbf{Pro $STC = 500 + 40Q - 6Q^2 + Q^3$:}
+
+$MC = 40 - 12Q + 3Q^2$, $AVC = 40 - 6Q + Q^2$
+
+$\min AVC$ nastává, když $MC = AVC$:
+\[
+    40 - 12Q + 3Q^2 = 40 - 6Q + Q^2
+\]
+\[
+    2Q^2 - 6Q = 0 \implies Q(2Q - 6) = 0 \implies \texthl{Q = 3}
+\]
+\[
+    AVC(3) = 40 - 18 + 9 = \texthl{31\text{ Kč/ks}}
+\]
+Při $P < 31$ Kč firma ukončí výrobu.
+}
+\end{multicols}
+
+\wpage
+\end{document}

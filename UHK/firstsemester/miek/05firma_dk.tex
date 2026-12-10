@@ -1,0 +1,224 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Chování firmy v dokonalé konkurenci}
+
+\begin{multicols}{2}
+\qaw{Charakteristiky a příjmy firmy v DK}{
+\textbl{1. Dokonalá konkurence (DK) -- předpoklady}
+\begin{itemize}[leftmargin=1.5em]
+    \item Velmi mnoho firem a spotřebitelů (žádný subjekt nemá tržní sílu).
+    \item Homogenní produkt (identické statky, perfektní substituty).
+    \item Volný vstup a výstup z trhu (žádné bariéry).
+    \item Dokonalá informovanost všech subjektů.
+    \item Firma je \texthl{příjemce ceny} (price-taker) -- tržní cena je dána.
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Příjmy firmy v DK}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Celkový příjem:} $TR = P \cdot Q$
+    \item \textbf{Průměrný příjem:} $AR = \frac{TR}{Q} = P$
+    \item \textbf{Mezní příjem:} $MR = \frac{dTR}{dQ} = P$
+    \item V DK platí: \texthl{$P = AR = MR$} (individuální poptávka je horizontální).
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Příjmy a náklady firmy v DK}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$P, Kč$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    \addplot[wprimary, domain=0:9] {5};
+    \node[right, font=\tiny] at (axis cs:7.5,5.3) {$P=AR=MR$};
+    \addplot[wsecondary, domain=0.5:9, samples=50] {0.4*(x-3)^2 + 1.5};
+    \node[right, font=\tiny] at (axis cs:7.5,7) {$MC$};
+    \addplot[wtertiary, domain=1:9, samples=50] {0.2*(x-5)^2 + 3.5};
+    \node[right, font=\tiny] at (axis cs:7.5,5.5) {$AC$};
+    \addplot[wpoint] coordinates {(4.87,5)};
+    \node[above, font=\tiny] at (axis cs:4.87,5) {$E$};
+    \draw[wtertiary] (axis cs:4.87,0) node[below, font=\tiny] {$Q^*$} -- (axis cs:4.87,5);
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item Optimum: $P = MC$ (bod $E$)
+    \item Zisk: $\pi = (P - AC) \cdot Q$ (obdélník nad $AC$)
+    \item Ztráta: když $P < AC$ ale $P > AVC$
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Maximalizace zisku a body zvratu}{
+\textbl{3. Podmínka maximalizace zisku}
+\begin{itemize}[leftmargin=1.5em]
+    \item Firma maximalizuje zisk, když:
+    \[ MR = MC \quad \text{(v DK: } P = MC \text{)} \]
+    \item Druhá podmínka: $MC$ musí protínat $MR$ zdola (rostoucí $MC$).
+\end{itemize}
+\vspace{0.5em}
+\textbl{4. Bod zvratu (Break-Even Point -- BEP)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Nastává při $P = \min AC$.
+    \item Firma dosahuje \texthl{nulového ekonomického zisku} ($\pi = 0$).
+    \item Pokrývá veškeré explicitní i implicitní náklady (normální zisk).
+\end{itemize}
+\vspace{0.5em}
+\textbl{5. Bod ukončení činnosti (Shutdown Point)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Nastává při $P = \min AVC$.
+    \item Pokud $P < \min AVC$: firma zastaví výrobu (ztráta $> FC$).
+    \item Pokud $\min AVC < P < \min AC$: firma vyrábí se ztrátou, ale ztráta $< FC$ (pokrývá alespoň variabilní náklady).
+\end{itemize}
+\vspace{0.5em}
+\textbl{6. Křivka nabídky firmy}
+\begin{itemize}[leftmargin=1.5em]
+    \item Rostoucí část křivky $MC$ \texthl{nad minimem $AVC$}.
+    \item Pod $\min AVC$ je nabídka nulová (firma ukončí činnost).
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Zisk, ztráta a ukončení činnosti}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$P, Kč$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    % Cena P
+    \addplot[wprimary, domain=0:9] {6};
+    \node[right, font=\tiny] at (axis cs:7.5,6.3) {$P$ (zisk)};
+    % MC
+    \addplot[wsecondary, domain=0.5:9, samples=50] {0.4*(x-3)^2 + 1.5};
+    \node[right, font=\tiny] at (axis cs:7.5,7) {$MC$};
+    % AC
+    \addplot[wtertiary, domain=1:9, samples=50] {0.2*(x-5)^2 + 3.5};
+    \node[right, font=\tiny] at (axis cs:7.5,5.5) {$AC$};
+    % AVC
+    \addplot[wtertiary, domain=1:9, samples=50, dashed] {0.2*(x-4)^2 + 2.15};
+    \node[right, font=\tiny] at (axis cs:7.5,4) {$AVC$};
+    % Optimum
+    \addplot[wpoint] coordinates {(5.58,6)};
+    % Ziskové pásmo
+    \fill[WPP!20!DP, opacity=0.5] (axis cs:0,3.5) rectangle (axis cs:5.58,6);
+    \node[font=\tiny] at (axis cs:2.5,4.8) {zisk};
+    % Min AVC
+    \addplot[wpoint] coordinates {(4,2.15)};
+    \node[below, font=\tiny] at (axis cs:4,2.15) {$\min AVC$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item Zelené pásmo = zisk ($P > AC$)
+    \item Mezi $AVC$ a $AC$ = ztráta, ale vyrábí
+    \item Pod $\min AVC$ = ukončí činnost
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Příklad 1: Optimum a zisk v DK}{
+Zadáno: $TR = 20000$ Kč, $MC = 20$ Kč, $AC = 10$ Kč.
+
+\textbf{a) Cena a produkce:}
+\begin{itemize}[leftmargin=1.5em]
+    \item V DK: $P = MC = 20$ Kč
+    \item $Q = \frac{TR}{P} = \frac{20000}{20} = \texthl{1000\text{ ks}}$
+\end{itemize}
+
+\textbf{b) Celkové náklady a zisk:}
+\[
+    TC = AC \cdot Q = 10 \cdot 1000 = 10000\text{ Kč}
+\]
+\[
+    \pi = TR - TC = 20000 - 10000 = \texthl{10000\text{ Kč}}
+\]
+
+\textbf{c) Zisk na jednotku:}
+\[
+    \frac{\pi}{Q} = P - AC = 20 - 10 = \texthl{10\text{ Kč/ks}}
+\]
+}
+\columnbreak
+\qaw{Příklad 2: Maximalizace zisku}{
+Zadáno: $TR = 100Q - 4Q^2$, $AC = Q + 10$.
+
+\textbf{a) Celkové náklady:}
+\[ TC = AC \cdot Q = Q^2 + 10Q \]
+
+\textbf{b) Mezní veličiny:}
+\[ MR = \frac{dTR}{dQ} = 100 - 8Q \]
+\[ MC = \frac{dTC}{dQ} = 2Q + 10 \]
+
+\textbf{c) Optimum ($MR = MC$):}
+\[
+    100 - 8Q = 2Q + 10 \implies 90 = 10Q \implies \texthl{Q^* = 9}
+\]
+
+\textbf{d) Cena a zisk:}
+\[
+    P = \frac{TR}{Q} = 100 - 4Q = 100 - 36 = 64\text{ Kč}
+\]
+\[
+    TR(9) = 100(9) - 4(81) = 576\text{ Kč}
+\]
+\[
+    TC(9) = 81 + 90 = 171\text{ Kč}
+\]
+\[
+    \pi = 576 - 171 = \texthl{405\text{ Kč}}
+\]
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Dlouhé období v dokonalé konkurenci}{
+\textbl{7. Vstup a výstup firem}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Kladný ekonomický zisk} ($\pi > 0$): Přitahuje nové firmy na trh $\to$ nabídka roste $\to$ cena klesá $\to$ zisk klesá.
+    \item \textbf{Záporný ekonomický zisk} ($\pi < 0$): Firmy odcházejí z trhu $\to$ nabídka klesá $\to$ cena roste $\to$ ztráta se zmenšuje.
+    \item \textbf{Dlouhodobá rovnováha:} $P = \min LRAC$ (nulový ekonomický zisk).
+\end{itemize}
+\vspace{0.5em}
+\textbl{8. Tržní nabídka}
+\begin{itemize}[leftmargin=1.5em]
+    \item Tržní nabídka = \texthl{horizontální součet} individuálních nabídek všech firem.
+    \item Každá firma nabízí podle $MC$ nad $\min AVC$.
+\end{itemize}
+}
+\columnbreak
+\qaw{Shrnutí klíčových vztahů v DK}{
+\begin{itemize}[leftmargin=1.5em]
+    \item $TR = P \cdot Q$
+    \item $AR = MR = P$
+    \item Optimum: $P = MC$
+    \item Zisk: $\pi = (P - AC) \cdot Q$
+    \item Bod zvratu: $P = \min AC$ ($\pi = 0$)
+    \item Shutdown: $P = \min AVC$
+    \item Nabídka firmy: $MC$ nad $\min AVC$
+    \item Dlouhé období: $P = \min LRAC$ ($\pi = 0$)
+\end{itemize}
+\vspace{0.5em}
+\textbl{Efektivnost DK:}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Alokační efektivnost:} $P = MC$ (cena odráží mezní náklady společnosti).
+    \item \textbf{Produkční efektivnost:} Firmy vyrábějí v minimu $AC$.
+    \item Celkový přebytek ($CS + PS$) je maximální.
+\end{itemize}
+}
+\end{multicols}
+
+\wpage
+\end{document}

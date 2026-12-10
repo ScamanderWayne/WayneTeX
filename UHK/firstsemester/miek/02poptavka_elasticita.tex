@@ -1,0 +1,205 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Poptávka, elasticita a chování spotřebitele}
+
+\begin{multicols}{2}
+\qaw{Poptávka a zákon klesající poptávky}{
+\textbl{1. Poptávka (Demand -- $D$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Souhrn zamýšlených koupí při různých cenách (za dané období, ostatní faktory konstantní -- \emph{ceteris paribus}).
+    \item \textbf{Zákon klesající poptávky:} S rostoucí cenou statku poptávané množství klesá (negativní vztah mezi $P$ a $Q_D$).
+    \item Důvody: \texthl{substituční efekt} (nahrazování dražšího levnějším) a \texthl{důchodový efekt} (pokles reálného důchodu při růstu ceny).
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Determinanty poptávky (posuny křivky $D$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Důchod spotřebitele ($I$) -- u normálních statků roste $D$ s $I$.
+    \item Ceny substitutů a komplementů.
+    \item Preference, očekávání, počet spotřebitelů.
+\end{itemize}
+\vspace{0.5em}
+\textbl{3. Výjimky zákona klesající poptávky}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Giffenův statek:} Extrémně méněcenný statek, u něhož růst ceny vyvolá růst poptávky (silný negativní důchodový efekt převáží substituční efekt).
+    \item \textbf{Veblenův efekt (snobský):} Poptávka roste s cenou, protože vysoká cena je symbolem prestiže.
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Poptávka, nabídka a tržní rovnováha}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$P$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none,
+]
+    \addplot[wprimary, domain=0.5:9, name path=D] {9 - x};
+    \node[right, font=\tiny] at (axis cs:7.5,1.5) {$D$};
+    \addplot[wsecondary, domain=0.5:9, name path=S] {1 + x};
+    \node[right, font=\tiny] at (axis cs:7.5,8.5) {$S$};
+    \addplot[wfill] fill between[of=D and S, soft clip={domain=1:4}];
+    \addplot[wpoint] coordinates {(4,5)};
+    \node[above right, font=\tiny] at (axis cs:4,5) {$E$};
+    \draw[wtertiary] (axis cs:4,0) node[below, font=\tiny] {$Q_E$} -- (axis cs:4,5) -- (axis cs:0,5) node[left, font=\tiny] {$P_E$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.5em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item[$E$] Tržní rovnováha: $Q_D = Q_S$
+    \item[$P_E$] Rovnovážná cena
+    \item[$Q_E$] Rovnovážné množství
+    \item Přebytek při $P > P_E$ ($S > D$)
+    \item Nedostatek při $P < P_E$ ($D > S$)
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Cenová elasticita poptávky ($E_{DP}$)}{
+\textbl{4. Definice a vzorec}
+\begin{itemize}[leftmargin=1.5em]
+    \item Měří citlivost poptávaného množství na změnu ceny statku.
+    \item \textbf{Arcová elasticita:}
+    \[
+        E_{DP} = \frac{\%\Delta Q}{\%\Delta P} = \frac{\Delta Q / Q}{\Delta P / P} = \frac{\Delta Q}{\Delta P} \cdot \frac{P}{Q}
+    \]
+    \item \textbf{Bodová elasticita:} $E_{DP} = \frac{dQ}{dP} \cdot \frac{P}{Q}$
+\end{itemize}
+\vspace{0.5em}
+\textbl{5. Typy cenové elasticity}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Elastická ($|E_{DP}| > 1$):} $\%\Delta Q > \%\Delta P$ -- změna ceny výrazně ovlivní množství (luxusní zboží).
+    \item \textbf{Neelastická ($|E_{DP}| < 1$):} $\%\Delta Q < \%\Delta P$ -- změna ceny má malý vliv na množství (léky, základní potraviny).
+    \item \textbf{Jednotkově elastická ($|E_{DP}| = 1$):} $\%\Delta Q = \%\Delta P$ -- celkový příjem se nemění.
+    \item \textbf{Dokonale elastická ($|E_{DP}| = \infty$):} Horizontální křivka (DK firma).
+    \item \textbf{Dokonale neelastická ($|E_{DP}| = 0$):} Vertikální křivka (poptávka je konstantní).
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Typy cenové elasticity}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$P$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    \addplot[wprimary, domain=1:9] {6 - 0.4*x};
+    \node[right, font=\tiny] at (axis cs:7.5,2.8) {elastická};
+    \addplot[wsecondary, domain=1:9] {9 - x};
+    \node[right, font=\tiny] at (axis cs:3.5,6) {neelastická};
+    \addplot[wtertiary, domain=0:9] {5};
+    \node[right, font=\tiny] at (axis cs:7.5,5.3) {$\infty$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.3em}
+\textbl{6. Vztah elasticity a celkového příjmu ($TR$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Elastická poptávka: pokles $P$ \texthl{zvyšuje} $TR$ (protože $Q$ roste více než $P$ klesá).
+    \item Neelastická poptávka: pokles $P$ \texthl{snižuje} $TR$ (protože $Q$ roste méně než $P$ klesá).
+    \item Při $|E_{DP}| = 1$ je $TR$ maximální.
+\end{itemize}
+\vspace{0.5em}
+\textbl{7. Determinanty elasticity}
+\begin{itemize}[leftmargin=1.5em]
+    \item Počet substitutů (více substitutů = elastičtější).
+    \item Podíl na rozpočtu (větší podíl = elastičtější).
+    \item Luxus vs. nutnost (nutnost = neelastičtější).
+    \item Časové období (delší období = elastičtější).
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Důchodová a křížová elasticita}{
+\textbl{8. Důchodová elasticita ($E_{ID}$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Měří citlivost poptávky na změnu důchodu:
+    \[
+        E_{ID} = \frac{\%\Delta Q}{\%\Delta I}
+    \]
+    \item \textbf{Normální statky:} $E_{ID} > 0$ (s růstem $I$ roste poptávka).
+    \item \textbf{Méněcenné (inferiorní) statky:} $E_{ID} < 0$ (s růstem $I$ klesá poptávka, např. levné potraviny).
+    \item \textbf{Luxusní statky:} $E_{ID} > 1$ (poptávka roste rychleji než důchod).
+\end{itemize}
+\vspace{0.5em}
+\textbl{9. Křížová elasticita ($E_{XY}$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Měří reakci poptávky po statku $X$ na změnu ceny statku $Y$:
+    \[
+        E_{XY} = \frac{\%\Delta Q_X}{\%\Delta P_Y}
+    \]
+    \item \textbf{Substituty:} $E_{XY} > 0$ (růst ceny kávy zvýší poptávku po čaji).
+    \item \textbf{Komplementy:} $E_{XY} < 0$ (růst ceny aut sníží poptávku po benzínu).
+    \item \textbf{Nezávislé statky:} $E_{XY} = 0$.
+\end{itemize}
+}
+\columnbreak
+\qaw{Substituční a důchodový efekt}{
+\textbl{10. Rozklad změny ceny}
+\begin{itemize}[leftmargin=1.5em]
+    \item Pokles ceny statku vyvolá celkovou změnu poptávaného množství, kterou lze rozdělit:
+    \item \textbf{Substituční efekt (SE):} Změna struktury spotřeby v důsledku změny \texthl{relativních cen}. Spotřebitel nahrazuje relativně drahý statek levnějším. SE je \texthl{vždy záporný} (pokles ceny zvyšuje množství).
+    \item \textbf{Důchodový efekt (DE):} Změna spotřeby v důsledku změny \texthl{reálného důchodu} vyvolané změnou ceny. U normálních statků je DE pozitivní, u méněcenných negativní.
+\end{itemize}
+\vspace{0.5em}
+\textbl{11. Giffenův statek}
+\begin{itemize}[leftmargin=1.5em]
+    \item Speciální případ méněcenného zboží, u něhož růst ceny vyvolá růst poptávaného množství.
+    \item Důvod: \texthl{negativní důchodový efekt převáží substituční efekt}.
+    \item Příklad: brambory ve Viktoriánské Anglii (podle legendy).
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Příklad 1: Výpočet cenové elasticity}{
+Cena statku se zvýšila z $P_1 = 50$ Kč na $P_2 = 60$ Kč. Poptávané množství kleslo ze $Q_1 = 100$ ks na $Q_2 = 80$ ks.
+
+\textbf{a) Procentuální změny:}
+\[
+    \%\Delta Q = \frac{80-100}{100} = -20\%, \quad
+    \%\Delta P = \frac{60-50}{50} = +20\%
+\]
+
+\textbf{b) Koeficient elasticity:}
+\[
+    E_{DP} = \frac{-20\%}{+20\%} = \texthl{-1}
+\]
+
+\textbf{c) Interpretace:}
+Absolutní hodnota $|E_{DP}| = 1$, jedná se o \texthl{jednotkově elastickou poptávku}. Celkový příjem $TR = P \cdot Q$ se při změně ceny nemění ($50 \cdot 100 = 60 \cdot 80 = 5000$).
+}
+\columnbreak
+\qaw{Příklad 2: Křížová elasticita a substituty}{
+Cena čaje ($P_Y$) vzrostla o $10\%$ ($\Delta P_Y = +10\%$). Reakcí na to vzrostla poptávka po kávě ($Q_X$) o $15\%$ ($\Delta Q_X = +15\%$).
+
+\textbf{a) Výpočet:}
+\[
+    E_{XY} = \frac{+15\%}{+10\%} = \texthl{+1{,}5}
+\]
+
+\textbf{b) Vztah mezi statky:}
+Protože je hodnota křížové elasticity kladná ($E_{XY} > 0$), jedná se o vzájemné \texthl{substituty} (čaj a káva).
+
+\vspace{0.5em}
+\textbl{Příklad 3: Důchodová elasticita}
+Důchod spotřebitele vzrostl o $20\%$, poptávka po statku $X$ vzrostla o $5\%$.
+\[
+    E_{ID} = \frac{5\%}{20\%} = \texthl{0{,}25}
+\]
+Statek je normální ($E_{ID} > 0$), ale nezbytnost ($0 < E_{ID} < 1$).
+}
+\end{multicols}
+
+\wpage
+\end{document}

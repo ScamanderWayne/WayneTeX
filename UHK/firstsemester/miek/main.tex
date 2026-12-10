@@ -11,7 +11,6 @@
 	heightrounded}
 \usepackage{enumitem}
 \usepackage{parskip}
-%\usepackage{nopageno}
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{mdframed}
@@ -22,14 +21,18 @@
 \usepackage{multicol}
 \usepackage{wrapfig}
 
-\usepackage{amsmath}   % Základ pro rovnice, matice, align prostředí
-\usepackage{amssymb}   % Rozšířená sada matematických symbolů (\mathbb, \mathfrak atd.)
-\usepackage{amsthm}    % Pro definice, věty, důkazy
-\usepackage{mathabx}   % Pokročilé matematické symboly
-\usepackage{stmaryrd}  % Sady pro teoretickou informatiku a pokročilou matematiku
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{cancel}
+\usepackage{booktabs}
+\usepackage{mathabx}
+\usepackage{stmaryrd}
 
-\usepackage{pgfplots}  % Pro grafy funkcí
+\usepackage{pgfplots}
 \pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
 
 \usepackage{pgfornament}
 \usepackage{multicolrule}
@@ -47,28 +50,19 @@
 
 \IfDarkModeTF{%
 \definecolor{DP}{HTML}{293133}%
-%
 \definecolor{antiDP}{HTML}{FFFFFF}%
-%
-\definecolor{WPP}{HTML}{00FFFF}%cyan
-\definecolor{WPP}{HTML}{0066CC}%blue
-\definecolor{WPP}{HTML}{C9A12A}%gold
-\definecolor{WPP}{HTML}{EC2B2B}%red
-\definecolor{WPP}{HTML}{39DDD5}%sort of cyan
+\definecolor{WPP}{HTML}{39DDD5}%
 }{%
 \definecolor{DP}{HTML}{FFFFFF}%
-%
 \definecolor{antiDP}{HTML}{000000}%
-%
-\definecolor{WPP}{HTML}{702632}%lightmode wine
+\definecolor{WPP}{HTML}{702632}%
 }
 
 \usepackage{tocloft}
-%\renewcommand{\cftsecpagefont}{\color{WPP}}
 \renewcommand{\cftsecleader}{\color{WPP}\cftdotfill{\cftdotsep}}
-\renewcommand{\cftsecpresnum}{\hfill}% Right-align
-\renewcommand{\cftsecaftersnum}[1]{}% Remove \hfil after number
-\renewcommand{\cftsecaftersnumb}{\hspace{1em}}% Space between number and section title
+\renewcommand{\cftsecpresnum}{\hfill}
+\renewcommand{\cftsecaftersnum}[1]{}
+\renewcommand{\cftsecaftersnumb}{\hspace{1em}}
 
 \NewDocumentCommand{\wtext}{m}{%
 {\subsection*{{\color{WPP}$\faGreaterThan$}\color{antiDP}#1}\nobreak}%
@@ -111,47 +105,25 @@
 \vspace{2pt}%
 }
 
-\NewDocumentCommand{\wayitem}{m m}{%
-\begin{itemize}[leftmargin=*]\setlength\itemsep{#2}%
-	#1%
-\end{itemize}%
-}
-
 \NewDocumentCommand{\wtem}{m}{%
 \item \textbl{#1} --%
 }
 
 \NewDocumentCommand{\wx}{}{%
-{$\color{WPP}\textbf{\vartimes}$}%
-}
-
-\NewDocumentCommand{\whlarrow}{}{%
-{{\color{WPP}$\hookrightarrow$}{ }}%
-}
-
-\NewDocumentCommand{\TODO}{}{%
-{\color{WPP}$\mapsto$ [TODO]}
-}
-
-\NewDocumentCommand{\CHECK}{}{%
-{\color{WPP}$\mapsto$ [CHECK]}
-}
-
-\NewDocumentCommand{\DORN}{}{%
-{\color{WPP}$\mapsto$ [DOING RN]}
+	{$\color{WPP}\textbf{\vartimes}$}%
 }
 
 \newenvironment{indentpara}[1][2em]{
   \setlength{\leftskip}{#1}%
-  \setlength{\parskip}{0pt}% No stretchable parskip
-  \setlength{\parindent}{0pt}% No indent
+  \setlength{\parskip}{0pt}%
+  \setlength{\parindent}{0pt}%
 }{\par}
 
 \newenvironment{wnumbered}{%
 \begin{enumerate}[label={\color{WPP}\textbf{\arabic*.}}]%
 }{\end{enumerate}}
 
-\NewDocumentCommand{\qaw}{m m}{%
+\NewDocumentCommand{\qaw}{m +m}{%
 \wtext{#1}%
 \begin{indentpara}%
 #2%
@@ -294,7 +266,7 @@
 \node[text width=0.95\textwidth,align=justify](Text){%
 {\color{antiDP}#1}} ;
 \node[shift={(-0.5cm,0.5cm)},anchor=north west](CNW)
-at (Text.north west) {\pgfornament[width=0.5cm]{31}}; %37
+at (Text.north west) {\pgfornament[width=0.5cm]{31}};
 \node[shift={(0cm,1cm)},anchor=north](CN) at (Text.north) {};
 \node[shift={(0.5cm,0.5cm)},anchor=north east](CNE)
 at (Text.north east) {\pgfornament[width=0.5cm,symmetry=v]{31}};
@@ -303,7 +275,6 @@ at (Text.south west) {\pgfornament[width=0.5cm,symmetry=h]{31}};
 \node[shift={(0cm,-1cm)},anchor=south](CS) at (Text.south) {};
 \node[shift={(0.5cm,-0.5cm)},anchor=south east](CSE)
 at (Text.south east) {\pgfornament[width=0.5cm,symmetry=c]{31}};
-%\pgfornamenthline{CNW}{CN}{north}{88}\pgfornamenthline{CN}{CNE}{north}{88}\pgfornamenthline{CSW}{CS}{south}{88}\pgfornamenthline{CS}{CSE}{south}{88}\pgfornamentvline{CNW}{CSW}{west}{88}\pgfornamentvline{CNE}{CSE}{east}{88}
 \end{tikzpicture}
 \end{center}
 }
@@ -314,7 +285,7 @@ at (Text.south east) {\pgfornament[width=0.5cm,symmetry=c]{31}};
 \color{WPP}
 \node[text width=#2\textwidth,align=justify](Text){%
 {\color{antiDP}#1}} ;
-\node[shift={(0cm,0cm)},anchor=north west](CNW) at (Text.north west) {}; %37
+\node[shift={(0cm,0cm)},anchor=north west](CNW) at (Text.north west) {};
 \node[shift={(-1cm,0cm)},anchor=north](CN1) at (Text.north) {};
 \node[shift={(1cm,0cm)},anchor=north](CN2) at (Text.north) {};
 \node[shift={(0cm,0cm)},anchor=north east](CNE) at (Text.north east) {};
@@ -324,7 +295,6 @@ at (Text.south east) {\pgfornament[width=0.5cm,symmetry=c]{31}};
 \node[shift={(0cm,-0.1cm)},anchor=south east](CSE) at (Text.south east) {};
 \pgfornamenthline{CNW}{CN2}{north}{88}\pgfornamenthline{CN1}{CNE}{north}{88}
 \pgfornamenthline{CSW}{CS2}{south}{88}\pgfornamenthline{CS1}{CSE}{south}{88}
-%\pgfornamentvline{CNW}{CSW}{west}{88}\pgfornamentvline{CNE}{CSE}{east}{88}
 \end{tikzpicture}
 \end{#3}
 }
@@ -335,7 +305,7 @@ at (Text.south east) {\pgfornament[width=0.5cm,symmetry=c]{31}};
 \color{WPP}
 \node[text width=#2\textwidth,align=justify](Text){%
 {\color{antiDP}#1}} ;
-\node[shift={(0cm,0cm)},anchor=north west](CNW) at (Text.north west) {}; %37
+\node[shift={(0cm,0cm)},anchor=north west](CNW) at (Text.north west) {};
 \node[shift={(-1cm,0cm)},anchor=north](CN1) at (Text.north) {};
 \node[shift={(1cm,0cm)},anchor=north](CN2) at (Text.north) {};
 \node[shift={(0cm,0cm)},anchor=north east](CNE) at (Text.north east) {};
@@ -343,52 +313,40 @@ at (Text.south east) {\pgfornament[width=0.5cm,symmetry=c]{31}};
 \node[shift={(-1cm,-0.1cm)},anchor=south](CS1) at (Text.south) {};
 \node[shift={(1cm,-0.1cm)},anchor=south](CS2) at (Text.south) {};
 \node[shift={(0cm,-0.1cm)},anchor=south east](CSE) at (Text.south east) {};
-%\pgfornamenthline{CNW}{CN2}{north}{88}\pgfornamenthline{CN1}{CNE}{north}{88}
 \pgfornamenthline{CSW}{CS2}{south}{88}\pgfornamenthline{CS1}{CSE}{south}{88}
-%\pgfornamentvline{CNW}{CSW}{west}{88}\pgfornamentvline{CNE}{CSE}{east}{88}
 \end{tikzpicture}
 \end{#3}
 }
 
-% Set global itemize properties with fixed spacing
 \setlist[itemize]{%
-  label=\textcolor{WPP}{$\Longrightarrow$}, % \textbullet \faGreaterThan \hookrightarrow
-  itemsep=4pt,    % Fixed spacing between items
-  parsep=2pt,     % Fixed spacing within items
-  topsep=4pt,     % Fixed spacing before/after list
-  partopsep=0pt   % No extra paragraph spacing
+  label=\textcolor{WPP}{$\Longrightarrow$},
+  itemsep=4pt,
+  parsep=2pt,
+  topsep=4pt,
+  partopsep=0pt
 }
 
-%\setlist[itemize]{label=\textcolor{WPP}{$\hookrightarrow$}}%\textbullet \faGreaterThan \Longrightarrow
-
-\usepackage[scale=0.8]{ccicons} % For Creative Commons icons, scaled to 80%
+\usepackage[scale=0.8]{ccicons}
 \usepackage{fancyhdr}
 
-% Configuring fancyhdr
 \pagestyle{fancy}
-\fancyhf{} % Clear default headers and footers
-%\fancyhead[R]{\wloss}
+\fancyhf{}
 \fancyfoot[L]{{\color{WPP}{\pgfornament[scale=0.35,ydelta=-3pt,color=antiDP]{11}}{ }
-\thepage . {\color{antiDP}stránka}}} % Left footer: Page number
-\fancyfoot[R]{%\pgfornament[scale=0.2,ydelta=-3pt,color=antiDP]{14}\pgfornament[scale=0.2,ydelta=-3pt,color=antiDP]{11}\hspace{1.5em}
+\thepage . {\color{antiDP}stránka}}}
+\fancyfoot[R]{%
 Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en}{\color{WPP}\ccbyncsaeu\-\ 4.0 International License}.{ }
-\pgfornament[scale=0.35,ydelta=-3pt,color=antiDP]{14}} % Right footer: CC license with icons
+\pgfornament[scale=0.35,ydelta=-3pt,color=antiDP]{14}}
 
-% Adjusting header/footer layout
-\renewcommand{\headrulewidth}{0pt} % Thin line under header
-\renewcommand{\footrulewidth}{0em} % Thin line above footer
-%\renewcommand{\footrule}{{\color{WPP}\hrule\vspace{1em}}} %\vskip-\footrulewidth
-\setlength{\headheight}{14.5pt} % Ensure sufficient header height to avoid warnings
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0em}
+\setlength{\headheight}{14.5pt}
 
 \usepackage[
-	%linktoc=all,
-	%allbordercolors={WPP},
-	%pdfborderstyle={/S/U/W 1},
 	hidelinks,
-    pdftitle={Matematika},       % PDF metadata: title
-    pdfauthor={Scamander Wayne},         % PDF metadata: author
-    pdfstartview=FitH,            % Fit page width to window
-    pdfduplex=DuplexFlipShortEdge % Double-sided printing, flip on short edge
+    pdftitle={MIEK -- Mikroekonomie},
+    pdfauthor={Scamander Wayne},
+    pdfstartview=FitH,
+    pdfduplex=DuplexFlipShortEdge
 ]{hyperref}
 
 \NewDocumentCommand{\lsection}{m}{%
@@ -401,15 +359,14 @@ Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc
   \begin{minipage}[t]{0.15\textwidth}
    \raggedleft
     \hyperlink{contents}{\wloss}
-  \end{minipage}%\vspace{-\baselineskip} % Compensate for section's default spacing
+  \end{minipage}%
 }
 
-\newcommand\blankpage{% comando pagina vuota
+\newcommand\blankpage{%
     \clearpage
     \begingroup
       \null
       \thispagestyle{empty}%
-      %\addtocounter{page}{-1}%
       \hypersetup{pageanchor=false}%
       \clearpage
     \endgroup
@@ -432,7 +389,6 @@ Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc
 	}%
 }
 
-% Redefine \UrlFont to use normal text font
 \renewcommand{\UrlFont}{\normalfont\small}
 \NewDocumentCommand{\wlink}{m m}{%
 	\IfDarkModeTF{%
@@ -443,11 +399,7 @@ Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc
 			colorlinks=false,%
 			linkbordercolor=WPP%
 			}%
-		\href{%
-			#1%
-			}{%
-			#2%
-			}%
+		\href{#1}{#2}%
 		\endgroup%
 	}{%
 	#2 (\url{#1})%
@@ -483,12 +435,9 @@ Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc
 	\IfDarkModeTF{\definecolor{WPP}{HTML}{FFD966}}{\definecolor{WPP}{HTML}{996600}}
 }
 
-% The cycling counter (starts at 1)
 \newcounter{WPPcounter}
 \setcounter{WPPcounter}{1}
 
-% Command to apply the color based on current counter value
-% and then increment with wrap-around (1→2→3→4→1...)
 \newcommand{\setWPP}{%
 \ifnum\value{WPPcounter}=1
 	\setblue
@@ -511,16 +460,72 @@ Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc
 \fi
 }
 
+% === WPP GRAF STYLY ===
+% === WPP TIKZ STYLY (pro \draw, \fill mimo axis) ===
+\tikzset{
+    wprimary/.style={color=WPP, very thick},
+    wsecondary/.style={color=WPP!50!antiDP, very thick},
+    wtertiary/.style={color=WPP!25!antiDP, thick, dashed},
+    wpoint/.style={only marks, mark=*, mark size=2pt, color=WPP},
+    wfill/.style={fill=WPP!15!DP, draw=none, opacity=0.6},
+}
+
+\pgfplotsset{
+    every axis/.append style={
+        axis lines=middle,
+        axis line style={color=antiDP, thick},
+        tick style={color=antiDP},
+        tick label style={color=antiDP, font=\tiny},
+        label style={color=antiDP},
+        grid=both,
+        grid style={line width=.05pt, draw=antiDP!8!DP},
+        major grid style={line width=.1pt, draw=antiDP!15!DP},
+        width=0.48\textwidth,
+        height=5.5cm,
+        samples=100,
+        enlargelimits=false,
+    },
+    wprimary/.style={color=WPP, very thick},
+    wsecondary/.style={color=WPP!50!antiDP, very thick},
+    wtertiary/.style={color=WPP!25!antiDP, thick, dashed},
+    wpoint/.style={only marks, mark=*, mark size=2pt, color=WPP},
+    wfill/.style={fill=WPP!15!DP, draw=none, opacity=0.6},
+}
+
+% === THEOREM PROSTŘEDÍ ===
+\theoremstyle{definition}
+\newtheorem{veta}{Věta}[section]
+\newtheorem{definice}[veta]{Definice}
+\newtheorem{priklad}[veta]{Příklad}
+\newtheorem{poznamka}[veta]{Poznámka}
+
+\makeatletter
+\def\@begintheorem#1#2{\trivlist\item[\hskip\labelsep{\color{WPP}\bfseries #1\ #2.}]}%
+\makeatother
+
+\NewDocumentCommand{\wcomparebox}{m}{%
+\begin{center}
+\begin{tikzpicture}
+\node[text width=0.95\textwidth, align=justify, fill=DP, draw=WPP,
+      thick, inner sep=6pt, rounded corners=2pt] {%
+    \color{antiDP}#1%
+};
+\end{tikzpicture}
+\end{center}
+}
+
 \usepackage{moresize}
 \usepackage{fontspec}
-\setmainfont{Tex Gyre Termes}
+\setmainfont{TeX Gyre Termes}
 \begin{document}\fontsize{10pt}{10pt}\selectfont\setlength\parindent{0em}
 	\subfile{00title}
-	\subfile{01entry}
-	\subfile{02poptavka}
-	\subfile{03thrmech}
-	\subfile{04elasticita}
-	\subfile{05vyrnakl}
-	\subfile{06firma_dk}
-	\subfile{00Apripravanatest}
+	\subfile{01zaklady}
+	\subfile{02poptavka_elasticita}
+	\subfile{03produkce_naklady}
+	\subfile{04trh_rovnovaha}
+	\subfile{05firma_dk}
+	\subfile{06monopol_a_trhy}
+	\subfile{07trh_vyrobni_faktory}
+	\subfile{08externality_stat}
+	\subfile{09pripravanatest}
 \end{document}

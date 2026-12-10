@@ -1,0 +1,185 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Monopol a tržní struktury}
+
+\begin{multicols}{2}
+\qaw{Monopol -- definice a zdroje}{
+\textbl{1. Definice monopolu}
+\begin{itemize}[leftmargin=1.5em]
+    \item Tržní struktura s \texthl{jediným prodejcem}, žádnými blízkými substituty a vysokými bariérami vstupu.
+    \item Firma má \texthl{tržní sílu} (market power) -- může ovlivňovat cenu.
+    \item Monopol je \texthl{price-maker}, nikoli price-taker.
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Zdroje monopolní síly}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Právní bariéry:} patenty, licence, autorská práva.
+    \item \textbf{Přirozený monopol:} silné ekonomie rozsahu (jedna firma může uspokojit celý trh s nižšími náklady než více firem) -- např. distribuce vody, elektřiny.
+    \item \textbf{Kontrola klíčového zdroje:} vlastnictví jedinečného vstupu.
+    \item \textbf{Síťové efekty:} hodnota služby roste s počtem uživatelů.
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Monopol vs. dokonalá konkurence}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$P, Kč$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    % Poptávka = AR
+    \addplot[wprimary, domain=0.5:9] {9 - x};
+    \node[right, font=\tiny] at (axis cs:7.5,1.5) {$D=AR$};
+    % MR
+    \addplot[wsecondary, domain=0.5:9] {9 - 2*x};
+    \node[right, font=\tiny] at (axis cs:3.5,2.5) {$MR$};
+    % MC
+    \addplot[wtertiary, domain=0.5:9, samples=50] {0.3*(x-2)^2 + 0.5};
+    \node[right, font=\tiny] at (axis cs:7.5,5.5) {$MC$};
+    % Optimum monopolu MR=MC
+    \addplot[wpoint] coordinates {(3.5, 2.3)};
+    \node[above, font=\tiny] at (axis cs:3.5,2.3) {$E_M$};
+    % Cena monopolu (na D)
+    \draw[wtertiary] (axis cs:3.5,0) node[below, font=\tiny] {$Q_M$} -- (axis cs:3.5,5.5);
+    \addplot[wpoint] coordinates {(3.5,5.5)};
+    \node[left, font=\tiny] at (axis cs:0,5.5) {$P_M$};
+    % DK rovnováha P=MC
+    \addplot[wpoint] coordinates {(5.3, 3.8)};
+    \node[below, font=\tiny] at (axis cs:5.3,3.8) {$E_{DK}$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item Monopol: $MR = MC$ $\to$ $Q_M$, cena $P_M$ z $D$
+    \item DK: $P = MC$ $\to$ $Q_{DK} > Q_M$, $P_{DK} < P_M$
+    \item Rozdíl = mrtvá ztráta monopolu
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Maximalizace zisku monopolu a mrtvá ztráta}{
+\textbl{3. Optimum monopolu}
+\begin{itemize}[leftmargin=1.5em]
+    \item Monopol čelí \texthl{klesající křivce poptávky}: $P = AR > MR$.
+    \item Pro lineární $D: P = a - bQ$ platí: $MR = a - 2bQ$ ($MR$ má dvojnásobný sklon).
+    \item Podmínka optima: $MR = MC$.
+    \item Cena se určuje z křivky poptávky v bodě $Q_M$.
+\end{itemize}
+\vspace{0.5em}
+\textbl{4. Mrtvá ztráta (Deadweight Loss -- DWL)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Monopol vyrábí \texthl{méně} za \texthl{vyšší cenu} než DK.
+    \item Vzniká ztráta celkového přebytku společnosti (transakce, které by byly efektivní v DK, se neuskuteční).
+    \item DWL = ztráta $CS + PS$ v důsledku restrikce výstupu.
+\end{itemize}
+\vspace{0.5em}
+\textbl{5. Monopolistická konkurence}
+\begin{itemize}[leftmargin=1.5em]
+    \item Mnoho firem, diferencovaný produkt, volný vstup/výstup.
+    \item Každá firma má malou tržní sílu (diferenciace značky).
+    \item Krátké období: $MR = MC$ (jako monopol, může mít zisk).
+    \item Dlouhé období: volný vstup $\to$ $P = AC$ (nulový ekonomický zisk, ale $P > MC$).
+\end{itemize}
+}
+\columnbreak
+\qaw{Oligopol a srovnání tržních struktur}{
+\textbl{6. Oligopol}
+\begin{itemize}[leftmargin=1.5em]
+    \item Několik málo firem ovládá trh, vysoké bariéry vstupu.
+    \item Firmy jsou \texthl{vzájemně závislé} -- rozhodování jedné ovlivňuje ostatní.
+    \item \textbf{Cournotův model:} Firmy soutěží v množství (berou cenu konkurenta jako danou).
+    \item \textbf{Nashova rovnováha:} Každá firma volí nejlepší strategii za předpokladu, že ostatní zůstávají u svých strategií.
+    \item \textbf{Kartel:} Firmy se dohodnou na koordinaci (omezení produkce, stanovení ceny) -- nelegální v mnoha zemích.
+\end{itemize}
+\vspace{0.5em}
+\wcomparebox{
+\small
+\begin{tabular}{l|c|c|c|c}
+\toprule
+& \textbf{DK} & \textbf{MK} & \textbf{Oligopol} & \textbf{Monopol} \\
+\midrule
+Počet firem & Velmi mnoho & Mnoho & Málo & Jeden \\
+Produkt & Homogenní & Diferenc. & Hom./Diff. & Unikátní \\
+Bariera vstupu & Žádná & Žádná & Vysoká & Velmi vysoká \\
+Cena & $P = MC$ & $P > MC$ & $P > MC$ & $P > MC$ \\
+Zisk (dl. obd.) & $\pi = 0$ & $\pi = 0$ & $\pi \geq 0$ & $\pi > 0$ \\
+\bottomrule
+\end{tabular}
+}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Příklad 1: Monopol -- výpočet optima}{
+Monopol čelí poptávce $P = 100 - 2Q$. Nákladová funkce je $TC = 20Q + Q^2$.
+
+\textbf{a) Mezní příjem a náklady:}
+\[
+    TR = P \cdot Q = 100Q - 2Q^2
+\]
+\[
+    MR = 100 - 4Q, \quad MC = 20 + 2Q
+\]
+
+\textbf{b) Optimum ($MR = MC$):}
+\[
+    100 - 4Q = 20 + 2Q \implies 80 = 6Q \implies \texthl{Q_M = 13{,}33}
+\]
+
+\textbf{c) Cena monopolu:}
+\[
+    P_M = 100 - 2(13{,}33) = \texthl{73{,}33\text{ Kč}}
+\]
+
+\textbf{d) Zisk:}
+\[
+    TR = 73{,}33 \cdot 13{,}33 = 977{,}78
+\]
+\[
+    TC = 20(13{,}33) + (13{,}33)^2 = 444{,}44
+\]
+\[
+    \pi = 977{,}78 - 444{,}44 = \texthl{533{,}33\text{ Kč}}
+\]
+}
+\columnbreak
+\qaw{Příklad 2: Srovnání s DK a DWL}{
+\textbf{e) Rovnováha v DK ($P = MC$):}
+\[
+    100 - 2Q = 20 + 2Q \implies 80 = 4Q \implies \texthl{Q_{DK} = 20}
+\]
+\[
+    P_{DK} = 100 - 2(20) = \texthl{60\text{ Kč}}
+\]
+
+\textbf{f) Mrtvá ztráta (DWL):}
+DWL je plocha trojúhelníku mezi $Q_M$ a $Q_{DK}$ pod křivkou $D$ a nad $MC$:
+\[
+    DWL = \frac{1}{2}(Q_{DK} - Q_M)(P_M - MC(Q_M))
+\]
+\[
+    MC(13{,}33) = 20 + 2(13{,}33) = 46{,}67
+\]
+\[
+    DWL = \frac{1}{2}(20 - 13{,}33)(73{,}33 - 46{,}67) = \texthl{88{,}89\text{ Kč}}
+\]
+
+\textbl{Shrnutí:}
+\begin{itemize}[leftmargin=1.5em]
+    \item Monopol vyrábí $13{,}33$ ks za $73{,}33$ Kč.
+    \item DK by vyráběla $20$ ks za $60$ Kč.
+    \item Mrtvá ztráta = $88{,}89$ Kč (neuskutečněné transakce).
+\end{itemize}
+}
+\end{multicols}
+
+\wpage
+\end{document}

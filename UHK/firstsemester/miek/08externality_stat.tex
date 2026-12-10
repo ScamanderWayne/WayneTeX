@@ -1,0 +1,173 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Externalitý, veřejné statky a státní intervence}
+
+\begin{multicols}{2}
+\qaw{Externalitý a tržní selhání}{
+\textbl{1. Co je externalita?}
+\begin{itemize}[leftmargin=1.5em]
+    \item Externalita = \texthl{vedlejší efekt} ekonomické činnosti, který ovlivňuje třetí strany, aniž by byl zohledněn v tržní ceně.
+    \item \textbf{Negativní externalita:} Škodí třetím stranám (znečištění, hluk).
+    \item \textbf{Pozitivní externalita:} Prospívá třetím stranám (vzdělání, výzkum).
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Negativní externalita a společenské náklady}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Soukromé náklady ($MPC$):} Náklady výrobce.
+    \item \textbf{Mezní společenské náklady ($MSC$):} $MSC = MPC + MEC$ (kde $MEC$ = mezní externí náklady).
+    \item Tržní rovnováha: $P = MPC$ (příliš mnoho výstupu z pohledu společnosti).
+    \item Efektivní rovnováha: $P = MSC$ (méně výstupu, vyšší cena).
+    \item Vzniká \texthl{mrtvá ztráta} (přebytečná produkce, která nepokrývá společenské náklady).
+\end{itemize}
+\vspace{0.5em}
+\textbl{3. Pozitivní externalita a společenské přínosy}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Soukromý přínos ($MPB$):} Užitek spotřebitele.
+    \item \textbf{Mezní společenský přínos ($MSB$):} $MSB = MPB + MEB$ (kde $MEB$ = mezní externí přínos).
+    \item Tržní rovnováha: $P = MPB$ (příliš málo výstupu z pohledu společnosti).
+    \item Efektivní rovnováha: $P = MSB$ (více výstupu, nižší cena).
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Negativní externalita (znečištění)}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$P, Kč$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    \addplot[wprimary, domain=0.5:9, name path=D] {9 - x};
+    \node[right, font=\tiny] at (axis cs:7.5,1.5) {$D=MPB$};
+    \addplot[wsecondary, domain=0.5:9, name path=MPC] {1 + x};
+    \node[right, font=\tiny] at (axis cs:7.5,8.5) {$MPC$};
+    \addplot[wtertiary, domain=0.5:9, name path=MSC] {2 + x};
+    \node[right, font=\tiny] at (axis cs:7.5,9.5) {$MSC$};
+    \addplot[wpoint] coordinates {(4,5)};
+    \node[below, font=\tiny] at (axis cs:4,5) {$E_{trh}$};
+    \addplot[wpoint] coordinates {(3.5,5.5)};
+    \node[above, font=\tiny] at (axis cs:3.5,5.5) {$E_{ef}$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item $E_{trh}$: příliš mnoho výstupu ($Q_{trh} > Q_{ef}$)
+    \item $E_{ef}$: efektivní množství ($MSC = D$)
+    \item DWL = ztráta z přebytečné produkce
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Veřejné statky a free-rider problém}{
+\textbl{4. Veřejné statky}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Neexludovatelnost:} Nelze vyloučit nikoho z užívání (obrana, veřejné osvětlení).
+    \item \textbf{Nerivalita:} Užívání jedním neomezuje užívání druhým.
+    \item Tržní mechanismus selhává -- soukromý trh je neposkytuje (free-rider problém).
+    \item Musí je poskytovat \texthl{stát} (zdanění, veřejná výroba).
+\end{itemize}
+\vspace{0.5em}
+\textbl{5. Common resources (společné zdroje)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Rivalita, ale neexludovatelnost (ryby v moři, čistý vzduch).
+    \item \textbf{Tragedy of the Commons:} Každý subjekt maximalizuje svůj užitek bez ohledu na ostatní $\to$ přetěžování zdroje $\to$ deplece.
+\end{itemize}
+\vspace{0.5em}
+\textbl{6. Státní intervence}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Daně (Pigouvské):} Internalizace negativní externalitý (daň = výše $MEC$).
+    \item \textbf{Subvence:} Podpora pozitivních externalit (vzdělání, výzkum).
+    \item \textbf{Kvóty a regulace:} Přímé omezení znečištění, emisní povolenky.
+    \item \textbf{Veřejná výroba:} Poskytování veřejných statků státem.
+\end{itemize}
+}
+\columnbreak
+\qaw{Gini koeficient a Lorenzova křivka}{
+\textbl{7. Míra nerovnosti v důchodovém rozdělení}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Lorenzova křivka:} Zobrazuje podíl celkového důchodu držený daným podílem populace (od nejchudších po nejbohatší).
+    \item \textbf{Gini koeficient:} Poměr plochy mezi linií dokonalé rovnosti a Lorenzovou křivkou ku celkové ploše pod linií rovnosti.
+    \item $G = 0$: dokonalá rovnost (každý má stejný důchod).
+    \item $G = 1$: dokonalá nerovnost (jeden subjekt má vše).
+    \item ČR: $G \approx 0{,}25$ (relativně nízká nerovnost).
+\end{itemize}
+}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={\small \% populace}, ylabel={\small \% důchodu},
+    xmin=0, xmax=100, ymin=0, ymax=100,
+    ticks=none, width=0.42\textwidth, height=4cm,
+]
+    \addplot[wprimary, domain=0:100] {x};
+    \node[right, font=\tiny] at (axis cs:80,85) {rovnost};
+    \addplot[wsecondary, domain=0:100, samples=50] {0.01*(x)^1.8};
+    \node[right, font=\tiny] at (axis cs:80,45) {Lorenz};
+    \fill[WPP!20!DP, opacity=0.5] (axis cs:0,0) -- (axis cs:100,100) -- plot[domain=100:0, samples=50] (axis cs:\x, {0.01*(\x)^1.8}) -- cycle;
+    \node[font=\tiny] at (axis cs:50,60) {Gini};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item Čím vzdálenější Lorenzova křivka od diagonály, tím vyšší $G$
+\end{itemize}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Příklad 1: Pigouvská daň}{
+Továrna produkuje $Q = 100$ jednotek. $MPC = 50$ Kč, $MEC = 20$ Kč. Tržní cena je $P = 70$ Kč.
+
+\textbf{a) Společenské náklady:}
+\[ MSC = MPC + MEC = 50 + 20 = 70\text{ Kč} \]
+
+\textbf{b) Efektivní daň:}
+\[ t = MEC = \texthl{20\text{ Kč/jednotka}} \]
+Po zavedení daně se $MPC$ posune nahoru na $MSC$, trh dosáhne efektivního množství.
+
+\textbf{c) Výsledek:}
+\begin{itemize}[leftmargin=1.5em]
+    \item Cena pro spotřebitele roste o $t$.
+    \item Množství klesá na efektivní úroveň.
+    \item Mrtvá ztráta z externalitý zmizí.
+\end{itemize}
+}
+\columnbreak
+\qaw{Příklad 2: Gini koeficient}{
+Pro zjednodušení: populace 5 osob s důchody (od nejnižšího): 10, 20, 30, 40, 100 (celkem 200).
+
+\textbf{a) Kumulativní podíly:}
+\begin{center}
+\small
+\begin{tabular}{c|c|c}
+\toprule
+\% populace & \% důchodu & kumul. \% důchodu \\
+\midrule
+20\% (1) & 5\% & 5\% \\
+40\% (2) & 10\% & 15\% \\
+60\% (3) & 15\% & 30\% \\
+80\% (4) & 20\% & 50\% \\
+100\% (5) & 50\% & 100\% \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\textbf{b) Gini (aproximační vzorec):}
+\[
+    G = 1 - \sum_{i=1}^{n} (X_i - X_{i-1})(Y_i + Y_{i-1})
+\]
+kde $X$ = kumulativní \% populace, $Y$ = kumulativní \% důchodu.
+
+Pro tuto distribuci: $G \approx \texthl{0{,}32}$ (mírná nerovnost).
+}
+\end{multicols}
+
+\wpage
+\end{document}

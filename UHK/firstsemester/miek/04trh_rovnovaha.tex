@@ -1,0 +1,156 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Tržní mechanizmus a cenové regulace}
+
+\begin{multicols}{2}
+\qaw{Tržní rovnováha a nerovnováha}{
+\textbl{1. Tržní rovnováha ($E$)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Nastává v průsečíku křivky nabídky ($S$) a poptávky ($D$).
+    \item Vzniká rovnovážná cena ($P_E$) a rovnovážné množství ($Q_E$).
+    \item V bodě $E$ platí: $Q_D = Q_S$ (žádný přebytek ani nedostatek).
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Přebytek (surplus) a nedostatek (shortage)}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Přebytek ($S > D$):} Cena je vyšší než $P_E$. Výrobci mají neprodané zásoby, tlak na pokles ceny.
+    \item \textbf{Nedostatek ($D > S$):} Cena je nižší než $P_E$. Poptávka převyšuje nabídku, tlak na růst ceny.
+    \item \textbf{Tržní mechanizmus:} Cenové signály automaticky (\uv{neviditelná ruka}) vedou k rovnováze.
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Tržní rovnováha, přebytek a nedostatek}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$Q$}, ylabel={$P$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    \addplot[wprimary, domain=0.5:9, name path=D] {9 - x};
+    \node[right, font=\tiny] at (axis cs:7.5,1.5) {$D$};
+    \addplot[wsecondary, domain=0.5:9, name path=S] {1 + x};
+    \node[right, font=\tiny] at (axis cs:7.5,8.5) {$S$};
+    \addplot[wpoint] coordinates {(4,5)};
+    \node[above right, font=\tiny] at (axis cs:4,5) {$E$};
+    \draw[wtertiary] (axis cs:4,0) node[below, font=\tiny] {$Q_E$} -- (axis cs:4,5) -- (axis cs:0,5) node[left, font=\tiny] {$P_E$};
+    % Cenový strop
+    \draw[wtertiary] (axis cs:0,3) node[left, font=\tiny] {$P_{max}$} -- (axis cs:9,3);
+    \node[above, font=\tiny, color=WPP] at (axis cs:6.5,3) {nedostatek};
+    % Cenové minimum
+    \draw[wtertiary] (axis cs:0,7) node[left, font=\tiny] {$P_{min}$} -- (axis cs:2.5,7);
+    \node[above, font=\tiny, color=WPP] at (axis cs:1.5,7) {přebytek};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item[$P_{max} < P_E$] Cenový strop $\to$ trvalý nedostatek
+    \item[$P_{min} > P_E$] Cenové minimum $\to$ trvalý přebytek
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Cenové regulace státu}{
+\textbl{3. Cenový strop (price ceiling)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Úředně stanovená \texthl{maximální} cena \texthl{pod} úrovní rovnováhy ($P_{max} < P_E$).
+    \item Způsobuje \texthl{trvalý nedostatek} statků ($Q_D > Q_S$).
+    \item Příklady: regulace nájemného, cenové kontroly v krizích.
+    \item Vedlejší efekty: černý trh, fronty, korupce při přidělování.
+\end{itemize}
+\vspace{0.5em}
+\textbl{4. Cenové minimum (price floor)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Úředně stanovená \texthl{minimální} cena \texthl{nad} úrovní rovnováhy ($P_{min} > P_E$).
+    \item Způsobuje \texthl{trvalý přebytek} ($Q_S > Q_D$).
+    \item Příklady: minimální mzda, zemědělské výkupní ceny.
+    \item Vedlejší efekty: nezaměstnanost (u MZ), nadprodukce, státní výkupy.
+\end{itemize}
+}
+\columnbreak
+\qaw{Teorém pavučiny (Cobweb Theorem)}{
+\textbl{5. Dynamická analýza trhu}
+\begin{itemize}[leftmargin=1.5em]
+    \item Zkoumá přizpůsobování trhu v čase, když nabídka reaguje na cenu se zpožděním (např. zemědělství: výrobní cyklus).
+    \item \textbf{Konvergující pavučina:} Výkyvy se tlumí, trh se vrací k rovnováze. Nastává, když sklon poptávky je mírnější než sklon nabídky ($|slope_D| < |slope_S|$).
+    \item \textbf{Divergující pavučina:} Výkyvy se zvětšují, trh se vzdaluje rovnováhy. Nastává, když $|slope_D| > |slope_S|$.
+    \item \textbf{Stabilní oscilace:} Amplituda výkyvů zůstává konstantní.
+\end{itemize}
+\vspace{0.5em}
+\textbl{6. Přebytek spotřebitele a výrobce}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Přebytek spotřebitele (CS):} Rozdíl mezi ochotou platit a skutečnou cenou (plocha pod $D$, nad $P_E$).
+    \item \textbf{Přebytek výrobce (PS):} Rozdíl mezi skutečnou cenou a minimální akceptovatelnou cenou (plocha nad $S$, pod $P_E$).
+    \item V bodě $E$ je celkový přebytek $CS + PS$ maximální.
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Příklad 1: Výpočet tržní rovnováhy}{
+Trh je popsán rovnicemi:
+\[ D: Q_D = 100 - 2P \qquad S: Q_S = 10 + 4P \]
+
+\textbf{a) Rovnovážná cena a množství:}
+\[
+    Q_D = Q_S \implies 100 - 2P = 10 + 4P
+\]
+\[
+    90 = 6P \implies \texthl{P_E = 15\text{ Kč}}
+\]
+\[
+    Q_E = 100 - 2(15) = \texthl{70\text{ ks}}
+\]
+
+\textbf{b) Cenový strop $P_{max} = 10$ Kč:}
+\[
+    Q_D = 100 - 2(10) = 80\text{ ks}
+\]
+\[
+    Q_S = 10 + 4(10) = 50\text{ ks}
+\]
+Nedostatek: $80 - 50 = \texthl{30\text{ ks}}$
+
+\textbf{c) Cenové minimum $P_{min} = 20$ Kč:}
+\[
+    Q_D = 100 - 2(20) = 60\text{ ks}
+\]
+\[
+    Q_S = 10 + 4(20) = 90\text{ ks}
+\]
+Přebytek: $90 - 60 = \texthl{30\text{ ks}}$
+}
+\columnbreak
+\qaw{Příklad 2: Přebytky a mrtvá ztráta}{
+\textbl{Přebytek spotřebitele (CS):}
+\[
+    CS = \int_0^{Q_E} D(Q)\,dQ - P_E \cdot Q_E
+\]
+Pro lineární $D: P = a - bQ$:
+\[
+    CS = \frac{1}{2}(a - P_E) \cdot Q_E
+\]
+
+\textbl{Přebytek výrobce (PS):}
+\[
+    PS = P_E \cdot Q_E - \int_0^{Q_E} S(Q)\,dQ
+\]
+Pro lineární $S: P = c + dQ$:
+\[
+    PS = \frac{1}{2}(P_E - c) \cdot Q_E
+\]
+
+\textbl{Mrtvá ztráta (DWL) při regulaci:}
+Při cenovém stropu $P_{max} < P_E$ vzniká mrtvá ztráta (znehodnocení zdrojů), protože se uskuteční méně transakcí než v rovnováze. Velikost DWL závisí na elasticitách $D$ a $S$.
+}
+\end{multicols}
+
+\wpage
+\end{document}

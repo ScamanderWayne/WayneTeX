@@ -1,0 +1,181 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Trh výrobních faktorů}
+
+\begin{multicols}{2}
+\qaw{Poptávka a nabídka práce}{
+\textbl{1. Trh práce -- základní principy}
+\begin{itemize}[leftmargin=1.5em]
+    \item Firmy \texthl{poptávají} práci (faktor výroby), domácnosti ji \texthl{nabízejí}.
+    \item Cena práce = \texthl{mzda} ($w$) -- hrubá mzda z pohledu zaměstnance, náklad z pohledu firmy.
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Poptávka po práci firmou}
+\begin{itemize}[leftmargin=1.5em]
+    \item Firmy poptávají práci do té doby, dokud mezní přínos práce převyšuje mezní náklad (mzdu).
+    \item \textbf{Mezní produkt práce v penězích ($MRP_L$):}
+    \[ MRP_L = MP_L \cdot P = \frac{\partial Q}{\partial L} \cdot P \]
+    \item Podmínka rovnováhy na trhu práce: \texthl{$MRP_L = w$}
+    \item Alternativně: $MP_L \cdot P = w$ nebo $\frac{MP_L}{w} = \frac{MP_K}{r}$
+\end{itemize}
+\vspace{0.5em}
+\textbl{3. Nabídka práce domácnostmi}
+\begin{itemize}[leftmargin=1.5em]
+    \item Závisí na rozhodování mezi \texthl{prací a volným časem} (leisure).
+    \item Efekt substituce: vyšší mzda $\to$ práce je atraktivnější (substituce volného času).
+    \item Efekt důchodu: vyšší mzda $\to$ více volného času (domácnost je bohatší).
+    \item Křivka nabídky práce může být \texthl{zpětně skloněná} (při velmi vysokých mzdách efekt důchodu převáží).
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Rovnováha na trhu práce}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$L$}, ylabel={$w$},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    \addplot[wprimary, domain=0.5:9, name path=D] {9 - x};
+    \node[right, font=\tiny] at (axis cs:7.5,1.5) {$D_L = MRP_L$};
+    \addplot[wsecondary, domain=0.5:9, name path=S] {1 + 0.8*x};
+    \node[right, font=\tiny] at (axis cs:7.5,7.5) {$S_L$};
+    \addplot[wpoint] coordinates {(4.44,4.56)};
+    \node[above right, font=\tiny] at (axis cs:4.44,4.56) {$E$};
+    \draw[wtertiary] (axis cs:4.44,0) node[below, font=\tiny] {$L_E$} -- (axis cs:4.44,4.56) -- (axis cs:0,4.56) node[left, font=\tiny] {$w_E$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item $D_L$ klesá (klesající $MP_L$)
+    \item $S_L$ může být zpětně skloněná
+    \item Minimální mzda = cenové minimum $\to$ nezaměstnanost
+\end{itemize}
+\vspace{0.5em}
+\textbl{4. Minimální mzda}
+\begin{itemize}[leftmargin=1.5em]
+    \item Cenové minimum na trhu práce ($w_{min} > w_E$).
+    \item Způsobuje \texthl{trvalý přebytek práce} = nezaměstnanost.
+    \item $Q_S$ (nabízená práce) $> Q_D$ (poptávaná práce).
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Trh kapitálu a půdy}{
+\textbl{5. Trh kapitálu}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Kapitál:} vyrobené výrobní prostředky (stroje, budovy, zařízení).
+    \item Cena kapitálu = \texthl{úrok} ($r$) -- cena za půjčení kapitálu.
+    \item Poptávka po kapitálu: firmy investují, dokud $MRP_K = r$.
+    \item Nabídka kapitálu: úspory domácností (odložená spotřeba).
+    \item \textbf{Hodnota budoucích peněz:} $PV = \frac{FV}{(1+r)^t}$ (současná hodnota).
+\end{itemize}
+\vspace{0.5em}
+\textbl{6. Trh půdy a renta}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Pozemková renta:} odměna za použití půdy (pevná nabídka půdy).
+    \item \textbf{Ricardovská renta:} rozdíl mezi výnosem na nejlepší půdě a na mezní (nejhorší) půdě.
+    \item Nabídka půdy je prakticky \texthl{dokonale neelastická} (vertikální křivka).
+    \item Cena půdy (renta) je určena poptávkou.
+\end{itemize}
+\vspace{0.5em}
+\textbl{7. Quasi-renta (kvazirenta)}
+\begin{itemize}[leftmargin=1.5em]
+    \item Příjem nad náklady, který vzniká v \texthl{krátkém období} u specializovaných faktorů, které nemohou být okamžitě přesunuty na jiné využití.
+    \item V dlouhém období kvazirenta mizí (faktory jsou mobilní).
+\end{itemize}
+}
+\columnbreak
+\qaw{Graf: Nabídka půdy a renta}{
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    xlabel={$A$ (půda)}, ylabel={$r_A$ (renta)},
+    xmin=0, xmax=10, ymin=0, ymax=10,
+    ticks=none, width=0.42\textwidth, height=4.5cm,
+]
+    % Vertikální nabídka půdy
+    \addplot[wprimary, domain=0:9] {5};
+    \node[above, font=\tiny] at (axis cs:7.5,5) {$S_A$ (fixní)};
+    % Poptávka
+    \addplot[wsecondary, domain=0.5:9] {9 - x};
+    \node[right, font=\tiny] at (axis cs:7.5,1.5) {$D_A$};
+    \addplot[wpoint] coordinates {(4,5)};
+    \node[above right, font=\tiny] at (axis cs:4,5) {$E$};
+    % Renta jako obdélník
+    \fill[WPP!20!DP, opacity=0.5] (axis cs:0,0) rectangle (axis cs:4,5);
+    \node[font=\tiny] at (axis cs:2,2.5) {renta};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.5em, font=\small]
+    \item Nabídka půdy je vertikální (fixní)
+    \item Renda = obdélník $r_A \times A$
+    \item Cena závisí pouze na poptávce
+\end{itemize}
+\vspace{0.5em}
+\textbl{8. Ekonomický zisk vs. renta}
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Ekonomický zisk:} $TR -$ (explicitní + implicitní náklady).
+    \item \textbf{Renta:} příjem nad náklady obětované příležitosti.
+    \item V dlouhém období v DK: ekonomický zisk = 0, renta může přetrvávat (u fixních faktorů).
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Příklad 1: Poptávka po práci}{
+Firma produkuje za pomoci produkční funkce $Q = 60L - L^2$. Tržní cena výstupu je $P = 5$ Kč. Mzda je $w = 100$ Kč.
+
+\textbf{a) Mezní produkt práce:}
+\[ MP_L = \frac{dQ}{dL} = 60 - 2L \]
+
+\textbf{b) Mezní produkt práce v penězích:}
+\[ MRP_L = MP_L \cdot P = (60 - 2L) \cdot 5 = 300 - 10L \]
+
+\textbf{c) Optimum firmy ($MRP_L = w$):}
+\[
+    300 - 10L = 100 \implies 10L = 200 \implies \texthl{L^* = 20}
+\]
+
+\textbf{d) Produkce v optimu:}
+\[ Q = 60(20) - 20^2 = 1200 - 400 = \texthl{800\text{ ks}} \]
+}
+\columnbreak
+\qaw{Příklad 2: Současná hodnota}{
+Investice přinese za 3 roky výnos $10000$ Kč. Diskontní sazba je $r = 5\%$.
+
+\textbf{Současná hodnota (PV):}
+\[
+    PV = \frac{FV}{(1+r)^t} = \frac{10000}{(1{,}05)^3} = \frac{10000}{1{,}1576} = \texthl{8638{,}38\text{ Kč}}
+\]
+
+\textbl{Interpretace:}
+\begin{itemize}[leftmargin=1.5em]
+    \item Investice je rentabilní, pokud její současné náklady $< 8638$ Kč.
+    \item Čím vyšší $r$, tím nižší $PV$ (budoucí peníze jsou méně hodnotné).
+\end{itemize}
+
+\vspace{0.5em}
+\textbl{Příklad 3: Minimální mzda}
+Rovnovážná mzda na trhu práce je $w_E = 120$ Kč, zaměstnanost $L_E = 500$. Stát stanoví minimální mzdu $w_{min} = 150$ Kč.
+
+\textbf{Dopad:}
+\begin{itemize}[leftmargin=1.5em]
+    \item $D_L(150) = 400$ (firmy poptávají méně práce)
+    \item $S_L(150) = 600$ (více lidí chce pracovat)
+    \item Nezaměstnanost: $600 - 400 = \texthl{200\text{ osob}}$
+\end{itemize}
+}
+\end{multicols}
+
+\wpage
+\end{document}

@@ -1,0 +1,180 @@
+\documentclass[main.tex]{subfiles}
+
+\begin{document}\setWPP
+\lsection{Příprava na test -- kompletní tahák}
+
+\wcomparebox{
+\small
+\begin{tabular}{l|c|c|c|c}
+\toprule
+& \textbf{DK} & \textbf{MK} & \textbf{Oligopol} & \textbf{Monopol} \\
+\midrule
+Počet firem & Velmi mnoho & Mnoho & Málo & Jeden \\
+Produkt & Homogenní & Diferenc. & Hom./Diff. & Unikátní \\
+Bariera vstupu & Žádná & Žádná & Vysoká & Velmi vysoká \\
+Cena & $P = MC$ & $P > MC$ & $P > MC$ & $P > MC$ \\
+Zisk (dl. obd.) & $\pi = 0$ & $\pi = 0$ & $\pi \geq 0$ & $\pi > 0$ \\
+Křivka $D$ firmy & Horizontální & Klesající & Klesající / závislá & Klesající ($D=AR$) \\
+\bottomrule
+\end{tabular}
+}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Klíčové vzorce -- Spotřebitel a poptávka}{
+\textbl{1. Elasticity}
+\begin{itemize}[leftmargin=1.5em]
+    \item $E_{DP} = \frac{\%\Delta Q}{\%\Delta P} = \frac{\Delta Q}{\Delta P} \cdot \frac{P}{Q}$
+    \item $|E_{DP}| > 1$ = elastická, $|E_{DP}| < 1$ = neelastická
+    \item $E_{ID} = \frac{\%\Delta Q}{\%\Delta I}$ ($>0$ normální, $<0$ méněcenný)
+    \item $E_{XY} = \frac{\%\Delta Q_X}{\%\Delta P_Y}$ ($>0$ substituty, $<0$ komplementy)
+\end{itemize}
+\vspace{0.5em}
+\textbl{2. Optimum spotřebitele}
+\begin{itemize}[leftmargin=1.5em]
+    \item $I = P_X \cdot X + P_Y \cdot Y$ (linie rozpočtu)
+    \item $MRS = \frac{MU_X}{MU_Y} = \frac{P_X}{P_Y}$ (optimum)
+    \item $\frac{MU_X}{P_X} = \frac{MU_Y}{P_Y}$ (Gossenův zákon)
+\end{itemize}
+\vspace{0.5em}
+\textbl{3. SE a DE při poklesu ceny $P_X$}
+\begin{itemize}[leftmargin=1.5em]
+    \item SE: $X$ zdražuje relativně $\to$ více $Y$, méně $X$ (vždy opačně)
+    \item DE: reálný důchod roste $\to$ více normálních statků
+    \item Giffen: DE převáží SE $\to$ pokles $P_X$ snižuje $Q_X$
+\end{itemize}
+}
+\columnbreak
+\qaw{Klíčové vzorce -- Firma a náklady}{
+\textbl{4. Náklady a příjmy}
+\begin{itemize}[leftmargin=1.5em]
+    \item $STC = FC + VC(Q)$
+    \item $AC = \frac{TC}{Q} = AFC + AVC$
+    \item $MC = \frac{dTC}{dQ} = \frac{dVC}{dQ}$
+    \item $TR = P \cdot Q$, $AR = \frac{TR}{Q}$, $MR = \frac{dTR}{dQ}$
+\end{itemize}
+\vspace{0.5em}
+\textbl{5. Optimum firmy}
+\begin{itemize}[leftmargin=1.5em]
+    \item Vždy: $MR = MC$
+    \item DK: $P = MR = MC$ (price-taker)
+    \item Monopol: $MR = MC$, cena z $D$
+    \item Pro lineární $D: P = a - bQ \implies MR = a - 2bQ$
+\end{itemize}
+\vspace{0.5em}
+\textbl{6. Body zvratu a ukončení}
+\begin{itemize}[leftmargin=1.5em]
+    \item Bod zvratu: $P = \min AC$ ($\pi = 0$)
+    \item Shutdown: $P = \min AVC$ (pod ním ukončit činnost)
+    \item Nabídka firmy v DK = $MC$ nad $\min AVC$
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Klíčové vzorce -- Trh a rovnováha}{
+\textbl{7. Tržní rovnováha}
+\begin{itemize}[leftmargin=1.5em]
+    \item $Q_D = Q_S \implies$ určí $P_E$, $Q_E$
+    \item Přebytek při $P > P_E$ ($S > D$)
+    \item Nedostatek při $P < P_E$ ($D > S$)
+\end{itemize}
+\vspace{0.5em}
+\textbl{8. Cenové regulace}
+\begin{itemize}[leftmargin=1.5em]
+    \item Strop ($P_{max} < P_E$): trvalý nedostatek
+    \item Minimum ($P_{min} > P_E$): trvalý přebytek
+    \item Minimální mzda = cenové minimum na trhu práce $\to$ nezaměstnanost
+\end{itemize}
+\vspace{0.5em}
+\textbl{9. Přebytky a DWL}
+\begin{itemize}[leftmargin=1.5em]
+    \item $CS = \int_0^{Q_E} D(Q)\,dQ - P_E \cdot Q_E$
+    \item $PS = P_E \cdot Q_E - \int_0^{Q_E} S(Q)\,dQ$
+    \item Regulace ceny vytváří mrtvou ztrátu (DWL)
+\end{itemize}
+}
+\columnbreak
+\qaw{Klíčové vzorce -- Trh VF a externalitý}{
+\textbl{10. Trh výrobních faktorů}
+\begin{itemize}[leftmargin=1.5em]
+    \item $MRP_L = MP_L \cdot P$ (poptávka po práci)
+    \item Optimum: $MRP_L = w$ (mzda)
+    \item $PV = \frac{FV}{(1+r)^t}$ (současná hodnota)
+    \item Renda: příjem nad náklady obětované příležitosti
+\end{itemize}
+\vspace{0.5em}
+\textbl{11. Externalitý}
+\begin{itemize}[leftmargin=1.5em]
+    \item Negativní: $MSC = MPC + MEC$ (příliš mnoho výstupu)
+    \item Pozitivní: $MSB = MPB + MEB$ (příliš málo výstupu)
+    \item Pigouvská daň = $MEC$ (internalizace)
+\end{itemize}
+\vspace{0.5em}
+\textbl{12. Veřejné statky a Gini}
+\begin{itemize}[leftmargin=1.5em]
+    \item Veřejný statek: neexludovatelnost + nerivalita
+    \item Free-rider problém $\to$ státní poskytování
+    \item $G = 0$ rovnost, $G = 1$ dokonalá nerovnost
+\end{itemize}
+}
+\end{multicols}
+
+\wbreak
+
+\begin{multicols}{2}
+\qaw{Často kladené testové otázky}{
+\begin{enumerate}[label=\textbf{\arabic*.}]
+    \item \textbf{Monopol oproti DK vyrábí:} \texthl{méně za vyšší cenu} ($Q_M < Q_{DK}$, $P_M > P_{DK}$).
+    \item \textbf{$AR$ vždy rovná se:} \texthl{$P$} (definice $AR = \frac{TR}{Q} = \frac{P \cdot Q}{Q} = P$).
+    \item \textbf{Vztah $AC$ a $AVC$:} $AC$ leží \texthl{vždy nad} $AVC$ (protože $AC = AVC + AFC$ a $AFC > 0$).
+    \item \textbf{Vertikální křivka poptávky:} \texthl{dokonale neelastická} ($E_{DP} = 0$).
+    \item \textbf{Křížová elasticita substitutů:} \texthl{kladná} ($E_{XY} > 0$).
+    \item \textbf{Křížová elasticita komplementů:} \texthl{záporná} ($E_{XY} < 0$).
+    \item \textbf{Pokles ceny u normálního statku:} SE $\to$ více, DE $\to$ více, celkem $\to$ \texthl{více}.
+    \item \textbf{Pokles ceny u Giffenova statku:} SE $\to$ více, DE $\to$ méně (silně), celkem $\to$ \texthl{méně}.
+    \item \textbf{Křivka $MC$ protíná $AC$:} v \texthl{minimu} $AC$ (zespoda).
+    \item \textbf{Firma vyrábí se ztrátou v krátkém období, pokud:} $\min AVC < P < \min AC$.
+    \item \textbf{Firma ukončí činnost, pokud:} $P < \min AVC$.
+    \item \textbf{Monopolistická konkurence v dlouhém období:} $\pi = 0$ ($P = AC$), ale $P > MC$.
+\end{enumerate}
+}
+\columnbreak
+\qaw{Rychlé numerické vzorce}{
+\textbl{Pro lineární funkce:}
+
+\textbf{Poptávka:} $Q_D = a - bP \implies P = \frac{a}{b} - \frac{Q}{b}$
+
+\textbf{Nabídka:} $Q_S = c + dP \implies P = -\frac{c}{d} + \frac{Q}{d}$
+
+\textbf{Rovnováha:} $a - bP = c + dP \implies P_E = \frac{a-c}{b+d}$
+
+\vspace{0.5em}
+\textbl{Pro monopol s lineární $D$:}
+
+$P = a - bQ \implies MR = a - 2bQ$
+
+$MR = MC \implies Q_M = \frac{a - MC}{2b}$
+
+$P_M = a - bQ_M = \frac{a + MC}{2}$
+
+\vspace{0.5em}
+\textbl{DWL monopolu:}
+
+$DWL = \frac{1}{2}(Q_{DK} - Q_M)(P_M - P_{DK})$ (aproximace pro lineární křivky)
+
+\vspace{0.5em}
+\textbl{Elasticita a $TR$:}
+\begin{itemize}[leftmargin=1.5em]
+    \item $|E_{DP}| > 1$: pokles $P$ zvyšuje $TR$
+    \item $|E_{DP}| < 1$: pokles $P$ snižuje $TR$
+    \item $|E_{DP}| = 1$: $TR$ je maximální
+\end{itemize}
+}
+\end{multicols}
+
+\wpage
+\end{document}

@@ -25,6 +25,10 @@
 \usepackage{amsmath}   % Základ pro rovnice, matice, align prostředí
 \usepackage{amssymb}   % Rozšířená sada matematických symbolů (\mathbb, \mathfrak atd.)
 \usepackage{amsthm}    % Pro definice, věty, důkazy
+\usepackage{mathtools}  % Nadstavba amsmath -- lepší mezery, \mathrlap, \DeclarePairedDelimiter
+\usepackage{cancel}     % Křížkové zkrácení: \cancel{x}, \bcancel{x}
+\usepackage{booktabs}   % Profesionální tabulky (Hornerovo schéma)
+\usepackage{interval}   % Psaní intervalů: \interval{-1}{1}
 \usepackage{mathabx}   % Pokročilé matematické symboly
 \usepackage{stmaryrd}  % Sady pro teoretickou informatiku a pokročilou matematiku
 
@@ -122,23 +126,23 @@
 }
 
 \NewDocumentCommand{\wx}{}{%
-{$\color{WPP}\textbf{\vartimes}$}%
+	{$\color{WPP}\textbf{\vartimes}$}%
 }
 
 \NewDocumentCommand{\whlarrow}{}{%
-{{\color{WPP}$\hookrightarrow$}{ }}%
+	{{\color{WPP}$\hookrightarrow${ }}}%
 }
 
 \NewDocumentCommand{\TODO}{}{%
-{\color{WPP}$\mapsto$ [TODO]}
+	{\color{WPP}$\mapsto$ [TODO]}
 }
 
 \NewDocumentCommand{\CHECK}{}{%
-{\color{WPP}$\mapsto$ [CHECK]}
+	{\color{WPP}$\mapsto$ [CHECK]}
 }
 
 \NewDocumentCommand{\DORN}{}{%
-{\color{WPP}$\mapsto$ [DOING RN]}
+	{\color{WPP}$\mapsto$ [DOING RN]}
 }
 
 \newenvironment{indentpara}[1][2em]{
@@ -151,7 +155,7 @@
 \begin{enumerate}[label={\color{WPP}\textbf{\arabic*.}}]%
 }{\end{enumerate}}
 
-\NewDocumentCommand{\qaw}{m m}{%
+\NewDocumentCommand{\qaw}{m +m}{%
 \wtext{#1}%
 \begin{indentpara}%
 #2%
@@ -401,7 +405,7 @@ Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc
   \begin{minipage}[t]{0.15\textwidth}
    \raggedleft
     \hyperlink{contents}{\wloss}
-  \end{minipage}%\vspace{-\baselineskip} % Compensate for section's default spacing
+  \end{minipage}%
 }
 
 \newcommand\blankpage{% comando pagina vuota
@@ -511,9 +515,88 @@ Tato práce je licencována pod \href{https://creativecommons.org/licenses/by-nc
 \fi
 }
 
+% === NOVÁ MATEMATICKÁ MAKRA ===
+
+% Limity
+\NewDocumentCommand{\limto}{m m}{%
+    \lim_{#1\,\to\,#2}%
+}
+\NewDocumentCommand{\dlim}{m m}{%
+    \lim\limits_{#1\,\to\,#2}%
+}
+
+% Derivace
+\NewDocumentCommand{\deriv}{m m}{%
+    \frac{\mathrm{d}#1}{\mathrm{d}#2}%
+}
+\NewDocumentCommand{\parderiv}{m m}{%
+    \frac{\partial#1}{\partial#2}%
+}
+
+% l'Hospitalovo pravidlo
+\NewDocumentCommand{\lH}{}{\stackrel{\text{(l'H)}}{=}}
+
+% Časté množiny
+\NewDocumentCommand{\R}{}{\mathbb{R}}
+\NewDocumentCommand{\N}{}{\mathbb{N}}
+\NewDocumentCommand{\Z}{}{\mathbb{Z}}
+\NewDocumentCommand{\Q}{}{\mathbb{Q}}
+
+% Zvýrazněný vzorec v boxu
+\NewDocumentCommand{\mathbox}{m}{%
+    \begin{center}
+    \begin{tikzpicture}
+        \node[text width=0.9\textwidth, align=center, fill=DP, draw=WPP, thick, inner sep=5pt] {%
+            \color{antiDP}$\displaystyle #1$%
+        };
+    \end{tikzpicture}
+    \end{center}
+}
+
+% === GLOBÁLNÍ PGFPlots STYL ===
+\pgfplotsset{
+    every axis/.append style={
+        axis lines=middle,
+        axis line style={color=antiDP, thick},
+        tick style={color=antiDP},
+        tick label style={color=antiDP, font=\tiny},
+        label style={color=antiDP},
+        grid=both,
+        grid style={line width=.1pt, draw=gray!30},
+        major grid style={line width=.2pt, draw=gray!50},
+        width=0.5\textwidth,
+        height=6cm,
+        samples=100,
+    },
+    wgraph/.style={
+        color=WPP,
+        thick,
+    },
+    wasymptote/.style={
+        color=antiDP,
+        dashed,
+        thick,
+    },
+    wpoint/.style={
+        only marks, mark=*, mark size=2pt, color=WPP,
+    }
+}
+
+% === THEOREM PROSTŘEDÍ ===
+\theoremstyle{definition}
+\newtheorem{veta}{Věta}[section]
+\newtheorem{definice}[veta]{Definice}
+\newtheorem{priklad}[veta]{Příklad}
+\newtheorem{poznamka}[veta]{Poznámka}
+
+% Přebarvení nadpisů theoremů do WPP
+\makeatletter
+\def\@begintheorem#1#2{\trivlist\item[\hskip\labelsep{\color{WPP}\bfseries #1\ #2.}]}%
+\makeatother
+
 \usepackage{moresize}
 \usepackage{fontspec}
-\setmainfont{Tex Gyre Termes}
+\setmainfont{TeX Gyre Termes}
 \begin{document}\fontsize{10pt}{10pt}\selectfont\setlength\parindent{0em}
 	\subfile{00title}
 	\subfile{01funkce}
