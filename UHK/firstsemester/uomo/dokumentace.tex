@@ -1,0 +1,89 @@
+\documentclass[12pt,a4paper]{article}
+
+% Základní balíčky pro češtinu
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[czech]{babel}
+
+% Jednoduché okraje
+\usepackage[margin=2.5cm]{geometry}
+
+% Obrázky
+\usepackage{graphicx}
+
+% Řádkování
+\usepackage{setspace}
+\onehalfspacing
+
+% Barvy - jen černá na bílé, žádné zvýrazňování
+\usepackage[monochrome]{xcolor}
+
+\begin{document}
+
+% ==================== TITULNÍ STRANA ====================
+\begin{titlepage}
+    \centering
+    \vspace*{3cm}
+
+    {\Large Univerzita Hradec Králové}\\[0.3cm]
+    {\large Fakulta informatiky a managementu}\\[2cm]
+
+    {\LARGE \bfseries Úvod do objektového modelování}\\[0.5cm]
+    {\Large Projekt}\\[2cm]
+
+    {\Huge \bfseries Hra inspirovaná FIFOU}\\[3cm]
+
+    {\large
+    \begin{tabular}{rl}
+        Autoři: & Libor Halík \\
+                & Jakub Udržal \\
+    \end{tabular}
+    }\\[3cm]
+
+    {\large Zimní semestr 2026/2027}
+
+    \vfill
+\end{titlepage}
+
+% ==================== TEXTovÝ POPIS ====================
+\section*{Zadání projektu}
+
+Naše herní studio dlouhodobě připravuje novou sportovní hru zaměřenou na fotbal. Chceme, aby hráči dostali možnost založit si vlastní účet, pod kterým budou vystupovat v celé hře. Každý hráč by si měl moci vytvořit nebo vybrat svůj tým, upravit jeho složení a nastavit taktiku podle toho, jak chce hrát.
+
+Hra by měla nabídnout několik způsobů hraní. Někdo si bude chtít jenom rychle zahrát jeden zápas, někdo dá přednost delší kariéře, kde postupuje přes celou sezónu, a někdo bude chtít změřit síly v turnaji proti jiným týmům. Všechny tyto herní režimy by měly být dostupné z hlavního menu.
+
+Samotný zápas musí umožnit hrát jeden tým proti druhému, zaznamenávat skóre a na konci určit vítěze. Každý tým se skládá z fotbalistů, kteří mají své jméno, číslo dresu, pozici na hřišti a celkové hodnocení. Během zápasu by mělo jít sledovat, jak se jednotlivým hráčům daří, a po skončení by měla být k dispozici statistika jak pro celý tým, tak pro jednotlivé fotbalisty.
+
+Hráč by měl mít možnost kdykoliv zobrazit své statistiky, podívat se na výsledky svých zápasů a případně upravit sestavu nebo taktiku před dalším utkáním. Systém by měl všechny tyto informace uchovávat, aby se hráč mohl kdykoliv vrátit a pokračovat tam, kde skončil.
+
+% ==================== MODEL PŘÍPADŮ UŽITÍ ====================
+\newpage
+\section*{Model případů užití}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.9\textwidth]{scr1.png}
+    \caption{Model případů užití}
+\end{figure}
+
+% ==================== ANALYTICKÝ MODEL TŘÍD ====================
+\newpage
+\section*{Analytický model tříd}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.95\textwidth]{scr2.png}
+    \caption{Analytický model tříd}
+\end{figure}
+
+% ==================== NÁVRHOVÝ MODEL TŘÍD ====================
+\newpage
+\section*{Návrhový model tříd}
+
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.95\textwidth]{scr3.png}
+    \caption{Návrhový model tříd}
+\end{figure}
+
+\end{document}
