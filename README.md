@@ -11,6 +11,12 @@ This repository contains my LaTeX notes and projects. Mostly for my own referenc
 ## Project Directory Tree
 
 - CV/
+  - CVdraft/
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/CVdraft/draft.pdf">draft PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/CVdraft/praxeemedis.pdf">praxeemedis PDF file</a>
+     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/CVdraft/draft.tex">draft raw TeX file</a>
+     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/CVdraft/simplehipstercv.cls">simplehipstercv TeX Class file</a>
+     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/CVdraft/simplehipstercv.sty">simplehipstercv TeX Style file</a>
    1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/LiborHalikCV.pdf">LiborHalikCV PDF file</a>
    2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/praxeemedis.pdf">praxeemedis PDF file</a>
    3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/LiborHalikCV.tex">LiborHalikCV raw TeX file</a>
@@ -22,156 +28,345 @@ This repository contains my LaTeX notes and projects. Mostly for my own referenc
    9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/CV/LiborHalikCV.toc">LiborHalikCV toc file</a>
 - Czech/
   - FGBook/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/FGBook/FGBook.pdf">FGBook PDF file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/FGBook/FGBook.tex">FGBook raw TeX file</a>
-     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/FGBook/waytex.sty">waytex TeX Style file</a>
-     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/FGBook/FGBook.html">FGBook html file</a>
-     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/FGBook/FGBook.toc">FGBook toc file</a>
-  - Sloh/
-    - 1984inspiration/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/1984inspiration/1984inspiration.pdf">1984inspiration PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/1984inspiration/1984inspiration.tex">1984inspiration raw TeX file</a>
-    - 20240604/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/20240604/20240604.pdf">20240604 PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/20240604/20240604.tex">20240604 raw TeX file</a>
-    - DanVanoce2024/
-      - ChatGPT/
-         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/DanVanoce2024/ChatGPT/chatgpt.pdf">chatgpt PDF file</a>
-         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/DanVanoce2024/ChatGPT/chatgpt.tex">chatgpt raw TeX file</a>
-      - Deepl/
-         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/DanVanoce2024/Deepl/deepl.pdf">deepl PDF file</a>
-         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/DanVanoce2024/Deepl/deepl.tex">deepl raw TeX file</a>
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/DanVanoce2024/hiswork.pdf">hiswork PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/DanVanoce2024/hiswork.tex">hiswork raw TeX file</a>
-    - Franz Kafka/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/Franz Kafka/franzkafka.pdf">franzkafka PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/Franz Kafka/franzkafka.tex">franzkafka raw TeX file</a>
-    - James Joyce/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/James Joyce/jamesjoyce.pdf">jamesjoyce PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/James Joyce/jamesjoyce.tex">jamesjoyce raw TeX file</a>
-    - OliwerTwist/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/OliwerTwist/OliwerTwist.pdf">OliwerTwist PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/OliwerTwist/OliwerTwist.tex">OliwerTwist raw TeX file</a>
-    - Prokrastinace/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/Prokrastinace/Prokrastinace.pdf">Prokrastinace PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/Prokrastinace/Prokrastinace.tex">Prokrastinace raw TeX file</a>
-    - WaltWhitman/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/WaltWhitman/WaltWhitman.pdf">WaltWhitman PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/WaltWhitman/WaltWhitman.tex">WaltWhitman raw TeX file</a>
-    - analyzaharrypotter/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/analyzaharrypotter/analyzaharrypotter.pdf">analyzaharrypotter PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/analyzaharrypotter/analyzaharrypotter.tex">analyzaharrypotter raw TeX file</a>
-    - bezruc/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/bezruc/bezruc.pdf">bezruc PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/bezruc/bezruc.tex">bezruc raw TeX file</a>
-    - bulgakov/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/bulgakov/bulgakov.pdf">bulgakov PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/bulgakov/bulgakov.tex">bulgakov raw TeX file</a>
-    - evropskaaamerickaproza/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/evropskaaamerickaproza/evropskaaamerickaproza.pdf">evropskaaamerickaproza PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/evropskaaamerickaproza/evropskaaamerickaproza.tex">evropskaaamerickaproza raw TeX file</a>
-    - havlicekpetrolej/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/havlicekpetrolej/havlicekpetrolej.pdf">havlicekpetrolej PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/havlicekpetrolej/havlicekpetrolej.tex">havlicekpetrolej raw TeX file</a>
-    - hlavacek/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/hlavacek/hlavacek.pdf">hlavacek PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/hlavacek/hlavacek.tex">hlavacek raw TeX file</a>
-    - namesti/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/namesti/namesti.pdf">namesti PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/namesti/namesti.tex">namesti raw TeX file</a>
-    - pleshoror/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/pleshoror/pleshoror.pdf">pleshoror PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/pleshoror/pleshoror.tex">pleshoror raw TeX file</a>
-    - pokrok/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/pokrok/pokrok.pdf">pokrok PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/pokrok/pokrok.tex">pokrok raw TeX file</a>
-    - silneslabestranky/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/silneslabestranky/silneslabestranky.pdf">silneslabestranky PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/silneslabestranky/silneslabestranky.tex">silneslabestranky raw TeX file</a>
-    - topol/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/topol/topol.pdf">topol PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/topol/topol.tex">topol raw TeX file</a>
-    - vanoce2023/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/vanoce2023/vanoce2023.pdf">vanoce2023 PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/vanoce2023/vanoce2023.tex">vanoce2023 raw TeX file</a>
-    - vanoce2024/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/vanoce2024/vanoce2024.pdf">vanoce2024 PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/vanoce2024/vanoce2024.tex">vanoce2024 raw TeX file</a>
-    - zdechlina/
-       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/zdechlina/zdechlina.pdf">zdechlina PDF file</a>
-       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Czech/Sloh/zdechlina/zdechlina.tex">zdechlina raw TeX file</a>
-- Math/
-  - Tryout/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/76hodina.pdf">76hodina PDF file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/math-tryout.pdf">math-tryout PDF file</a>
-     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/math-vectors.pdf">math-vectors PDF file</a>
-     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/vectors-exam.pdf">vectors-exam PDF file</a>
-     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/76hodina.tex">76hodina raw TeX file</a>
-     6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/math-tryout.tex">math-tryout raw TeX file</a>
-     7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/math-vectors.tex">math-vectors raw TeX file</a>
-     8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/Math/Tryout/vectors-exam.tex">vectors-exam raw TeX file</a>
 - MyPackages/
    1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/MyPackages/waytex.sty">waytex TeX Style file</a>
    2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/MyPackages/wsloh.sty">wsloh TeX Style file</a>
    3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/MyPackages/sourcecontrol.py">sourcecontrol Python script</a>
+- SSOH/
+  - Czech/
+    - FGBook/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/FGBook.pdf">FGBook PDF file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/1984.tex">1984 raw TeX file</a>
+       3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/FGBook.tex">FGBook raw TeX file</a>
+       4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/TOC.tex">TOC raw TeX file</a>
+       5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/doriangray.tex">doriangray raw TeX file</a>
+       6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/godot.tex">godot raw TeX file</a>
+       7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/hamlet.tex">hamlet raw TeX file</a>
+       8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/havran.tex">havran raw TeX file</a>
+       9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/hobit.tex">hobit raw TeX file</a>
+       10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/inferno.tex">inferno raw TeX file</a>
+       11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/krysar.tex">krysar raw TeX file</a>
+       12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/kytice.tex">kytice raw TeX file</a>
+       13. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/letapodpsa.tex">letapodpsa raw TeX file</a>
+       14. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/maj.tex">maj raw TeX file</a>
+       15. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/nemoc.tex">nemoc raw TeX file</a>
+       16. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/oliwertwist.tex">oliwertwist raw TeX file</a>
+       17. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/otecgoriot.tex">otecgoriot raw TeX file</a>
+       18. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/potter.tex">potter raw TeX file</a>
+       19. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/promena.tex">promena raw TeX file</a>
+       20. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/revizor.tex">revizor raw TeX file</a>
+       21. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/romeoajulie.tex">romeoajulie raw TeX file</a>
+       22. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/ruze.tex">ruze raw TeX file</a>
+       23. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/spalovac.tex">spalovac raw TeX file</a>
+       24. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/srnci.tex">srnci raw TeX file</a>
+       25. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/velkygatsby.tex">velkygatsby raw TeX file</a>
+       26. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/vincicode.tex">vincicode raw TeX file</a>
+       27. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/zlocinatrest.tex">zlocinatrest raw TeX file</a>
+       28. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/waytex.sty">waytex TeX Style file</a>
+       29. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/FGBook/FGBook.toc">FGBook toc file</a>
+    - Sloh/
+      - 1984inspiration/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/1984inspiration/1984inspiration.pdf">1984inspiration PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/1984inspiration/1984inspiration.tex">1984inspiration raw TeX file</a>
+      - 20240604/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/20240604/20240604.pdf">20240604 PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/20240604/20240604.tex">20240604 raw TeX file</a>
+      - DanVanoce2024/
+        - ChatGPT/
+           1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/DanVanoce2024/ChatGPT/chatgpt.pdf">chatgpt PDF file</a>
+           2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/DanVanoce2024/ChatGPT/chatgpt.tex">chatgpt raw TeX file</a>
+        - Deepl/
+           1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/DanVanoce2024/Deepl/deepl.pdf">deepl PDF file</a>
+           2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/DanVanoce2024/Deepl/deepl.tex">deepl raw TeX file</a>
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/DanVanoce2024/hiswork.pdf">hiswork PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/DanVanoce2024/hiswork.tex">hiswork raw TeX file</a>
+      - Franz Kafka/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/Franz Kafka/franzkafka.pdf">franzkafka PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/Franz Kafka/franzkafka.tex">franzkafka raw TeX file</a>
+      - James Joyce/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/James Joyce/jamesjoyce.pdf">jamesjoyce PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/James Joyce/jamesjoyce.tex">jamesjoyce raw TeX file</a>
+      - OliwerTwist/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/OliwerTwist/OliwerTwist.pdf">OliwerTwist PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/OliwerTwist/OliwerTwist.tex">OliwerTwist raw TeX file</a>
+      - Prokrastinace/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/Prokrastinace/Prokrastinace.pdf">Prokrastinace PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/Prokrastinace/Prokrastinace.tex">Prokrastinace raw TeX file</a>
+      - WaltWhitman/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/WaltWhitman/WaltWhitman.pdf">WaltWhitman PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/WaltWhitman/WaltWhitman.tex">WaltWhitman raw TeX file</a>
+      - absurdnidramacekaninagodota/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/absurdnidramacekaninagodota/absurdnidramacekaninagodota.pdf">absurdnidramacekaninagodota PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/absurdnidramacekaninagodota/absurdnidramacekaninagodota.tex">absurdnidramacekaninagodota raw TeX file</a>
+      - analyzaharrypotter/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/analyzaharrypotter/analyzaharrypotter.pdf">analyzaharrypotter PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/analyzaharrypotter/analyzaharrypotter.tex">analyzaharrypotter raw TeX file</a>
+      - bezruc/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/bezruc/bezruc.pdf">bezruc PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/bezruc/bezruc.tex">bezruc raw TeX file</a>
+      - bulgakov/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/bulgakov/bulgakov.pdf">bulgakov PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/bulgakov/bulgakov.tex">bulgakov raw TeX file</a>
+      - cimrmani/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/cimrmani/cimrmani.pdf">cimrmani PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/cimrmani/cimrmani.tex">cimrmani raw TeX file</a>
+      - evropskaaamerickaproza/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/evropskaaamerickaproza/evropskaaamerickaproza.pdf">evropskaaamerickaproza PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/evropskaaamerickaproza/evropskaaamerickaproza.tex">evropskaaamerickaproza raw TeX file</a>
+      - havlicekpetrolej/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/havlicekpetrolej/havlicekpetrolej.pdf">havlicekpetrolej PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/havlicekpetrolej/havlicekpetrolej.tex">havlicekpetrolej raw TeX file</a>
+      - hlavacek/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/hlavacek/hlavacek.pdf">hlavacek PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/hlavacek/hlavacek.tex">hlavacek raw TeX file</a>
+      - hlavaxxii/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/hlavaxxii/hlavaxxii.pdf">hlavaxxii PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/hlavaxxii/hlavaxxii.tex">hlavaxxii raw TeX file</a>
+      - interview/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/interview/interview.pdf">interview PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/interview/interview.tex">interview raw TeX file</a>
+      - javsai/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/javsai/javsai.pdf">javsai PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/javsai/javsai.tex">javsai raw TeX file</a>
+      - killme/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/killme/killme.pdf">killme PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/killme/killme.tex">killme raw TeX file</a>
+      - knihajedar/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/knihajedar/knihajedar.pdf">knihajedar PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/knihajedar/knihajedar.tex">knihajedar raw TeX file</a>
+      - namesti/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/namesti/namesti.pdf">namesti PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/namesti/namesti.tex">namesti raw TeX file</a>
+      - otapavel/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/otapavel/otapavel.pdf">otapavel PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/otapavel/otapavel.tex">otapavel raw TeX file</a>
+      - pleshoror/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/pleshoror/pleshoror.pdf">pleshoror PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/pleshoror/pleshoror.tex">pleshoror raw TeX file</a>
+      - pokrok/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/pokrok/pokrok.pdf">pokrok PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/pokrok/pokrok.tex">pokrok raw TeX file</a>
+      - pratchett/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/pratchett/pratchett.pdf">pratchett PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/pratchett/pratchett.tex">pratchett raw TeX file</a>
+      - silneslabestranky/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/silneslabestranky/silneslabestranky.pdf">silneslabestranky PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/silneslabestranky/silneslabestranky.tex">silneslabestranky raw TeX file</a>
+      - topol/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/topol/topol.pdf">topol PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/topol/topol.tex">topol raw TeX file</a>
+      - vanoce2023/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/vanoce2023/vanoce2023.pdf">vanoce2023 PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/vanoce2023/vanoce2023.tex">vanoce2023 raw TeX file</a>
+      - vanoce2024/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/vanoce2024/vanoce2024.pdf">vanoce2024 PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/vanoce2024/vanoce2024.tex">vanoce2024 raw TeX file</a>
+      - zdechlina/
+         1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/zdechlina/zdechlina.pdf">zdechlina PDF file</a>
+         2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Czech/Sloh/zdechlina/zdechlina.tex">zdechlina raw TeX file</a>
+  - CzechNew/
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/darkmode_literatura_halik.pdf">darkmode_literatura_halik PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/lightmode_literatura_halik.pdf">lightmode_literatura_halik PDF file</a>
+     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/literature.pdf">literature PDF file</a>
+     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/00TOC.tex">00TOC raw TeX file</a>
+     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/00tryout.tex">00tryout raw TeX file</a>
+     6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/01.01.tex">01.01 raw TeX file</a>
+     7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/01.02.tex">01.02 raw TeX file</a>
+     8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/01.tex">01 raw TeX file</a>
+     9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/02.01.tex">02.01 raw TeX file</a>
+     10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/02.02.tex">02.02 raw TeX file</a>
+     11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/02.03.tex">02.03 raw TeX file</a>
+     12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/02.04.tex">02.04 raw TeX file</a>
+     13. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/02.05.tex">02.05 raw TeX file</a>
+     14. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/02.06.tex">02.06 raw TeX file</a>
+     15. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/02.tex">02 raw TeX file</a>
+     16. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/03.01.tex">03.01 raw TeX file</a>
+     17. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/03.02.tex">03.02 raw TeX file</a>
+     18. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/03.03.tex">03.03 raw TeX file</a>
+     19. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/03.04.tex">03.04 raw TeX file</a>
+     20. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/03.05.tex">03.05 raw TeX file</a>
+     21. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/03.06.tex">03.06 raw TeX file</a>
+     22. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/03.tex">03 raw TeX file</a>
+     23. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/04.01.tex">04.01 raw TeX file</a>
+     24. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/04.02.tex">04.02 raw TeX file</a>
+     25. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/04.03.tex">04.03 raw TeX file</a>
+     26. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/04.04.tex">04.04 raw TeX file</a>
+     27. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/04.05.tex">04.05 raw TeX file</a>
+     28. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/04.06.tex">04.06 raw TeX file</a>
+     29. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/04.tex">04 raw TeX file</a>
+     30. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/literature.tex">literature raw TeX file</a>
+     31. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/part1.tex">part1 raw TeX file</a>
+     32. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/literature.tks">literature tks file</a>
+     33. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/CzechNew/literature.toc">literature toc file</a>
+  - Economics/
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/darkmode.pdf">darkmode PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/ekobook.pdf">ekobook PDF file</a>
+     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/lightmode.pdf">lightmode PDF file</a>
+     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/00TOC.tex">00TOC raw TeX file</a>
+     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/01pojmy.tex">01pojmy raw TeX file</a>
+     6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/02pojisteni.tex">02pojisteni raw TeX file</a>
+     7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/03management.tex">03management raw TeX file</a>
+     8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/04logistika.tex">04logistika raw TeX file</a>
+     9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/05korporace.tex">05korporace raw TeX file</a>
+     10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/06banky.tex">06banky raw TeX file</a>
+     11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/07nhospodarstvi.tex">07nhospodarstvi raw TeX file</a>
+     12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/08kapital.tex">08kapital raw TeX file</a>
+     13. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/09majetek.tex">09majetek raw TeX file</a>
+     14. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/10daneutrpeni.tex">10daneutrpeni raw TeX file</a>
+     15. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/11hpodniku.tex">11hpodniku raw TeX file</a>
+     16. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/12cp.tex">12cp raw TeX file</a>
+     17. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/13pab.tex">13pab raw TeX file</a>
+     18. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/14odmenymzda.tex">14odmenymzda raw TeX file</a>
+     19. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/15marketmix.tex">15marketmix raw TeX file</a>
+     20. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/16banksluzby.tex">16banksluzby raw TeX file</a>
+     21. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/17sos.tex">17sos raw TeX file</a>
+     22. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/18moan.tex">18moan raw TeX file</a>
+     23. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/19space.tex">19space raw TeX file</a>
+     24. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/20vazpp.tex">20vazpp raw TeX file</a>
+     25. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/ekobook.tex">ekobook raw TeX file</a>
+     26. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/ekobook.toc">ekobook toc file</a>
+     27. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/loss.pgf">loss pgf file</a>
+     28. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Economics/session.tks">session tks file</a>
+  - Math/
+    - Tryout/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/17gon.pdf">17gon PDF file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/76hodina.pdf">76hodina PDF file</a>
+       3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/fortinker.pdf">fortinker PDF file</a>
+       4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/math-tryout.pdf">math-tryout PDF file</a>
+       5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/math-vectors.pdf">math-vectors PDF file</a>
+       6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/somethingsomethingmakkyfuckmylife.pdf">somethingsomethingmakkyfuckmylife PDF file</a>
+       7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/standalone.pdf">standalone PDF file</a>
+       8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/vectors-exam.pdf">vectors-exam PDF file</a>
+       9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/17gon.tex">17gon raw TeX file</a>
+       10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/76hodina.tex">76hodina raw TeX file</a>
+       11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/fortinker.tex">fortinker raw TeX file</a>
+       12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/math-tryout.tex">math-tryout raw TeX file</a>
+       13. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/math-vectors.tex">math-vectors raw TeX file</a>
+       14. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/somethingsomethingmakkyfuckmylife.tex">somethingsomethingmakkyfuckmylife raw TeX file</a>
+       15. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/standalone.tex">standalone raw TeX file</a>
+       16. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/Math/Tryout/vectors-exam.tex">vectors-exam raw TeX file</a>
+  - biggestprojectsofar/
+    - CS/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Hamlet.pdf">Hamlet PDF file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/title.pdf">title PDF file</a>
+       3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/1984.tex">1984 raw TeX file</a>
+       4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/BigGatsby.tex">BigGatsby raw TeX file</a>
+       5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Bilanemoc.tex">Bilanemoc raw TeX file</a>
+       6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/DaVincisCode.tex">DaVincisCode raw TeX file</a>
+       7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Hamlet.tex">Hamlet raw TeX file</a>
+       8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/HarryPotter.tex">HarryPotter raw TeX file</a>
+       9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Havran.tex">Havran raw TeX file</a>
+       10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Hobbit.tex">Hobbit raw TeX file</a>
+       11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Inferno.tex">Inferno raw TeX file</a>
+       12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Jmenoruze.tex">Jmenoruze raw TeX file</a>
+       13. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Krysar.tex">Krysar raw TeX file</a>
+       14. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Kytice.tex">Kytice raw TeX file</a>
+       15. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/ObrazDorianaGraye.tex">ObrazDorianaGraye raw TeX file</a>
+       16. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/OliverTwist.tex">OliverTwist raw TeX file</a>
+       17. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Oselastin.tex">Oselastin raw TeX file</a>
+       18. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/OtecGoriot.tex">OtecGoriot raw TeX file</a>
+       19. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Potopa.tex">Potopa raw TeX file</a>
+       20. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Promena.tex">Promena raw TeX file</a>
+       21. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/RUR.tex">RUR raw TeX file</a>
+       22. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Revizor.tex">Revizor raw TeX file</a>
+       23. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/RomeoaJulie.tex">RomeoaJulie raw TeX file</a>
+       24. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/TOC.tex">TOC raw TeX file</a>
+       25. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/Zlocinatrest.tex">Zlocinatrest raw TeX file</a>
+       26. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/czech.tex">czech raw TeX file</a>
+       27. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/title.tex">title raw TeX file</a>
+       28. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/CS/czech.toc">czech toc file</a>
+    - EKO/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/EKO/ekonomie.tex">ekonomie raw TeX file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/EKO/title.tex">title raw TeX file</a>
+    - ENG/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/ENG/english.tex">english raw TeX file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/ENG/title.tex">title raw TeX file</a>
+    - MAT/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/MAT/matematika.tex">matematika raw TeX file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/MAT/title.tex">title raw TeX file</a>
+    - Other/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/Other/other.tex">other raw TeX file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/Other/title.tex">title raw TeX file</a>
+    - UCE/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/UCE/title.tex">title raw TeX file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/UCE/ucetnictvi.tex">ucetnictvi raw TeX file</a>
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/main.pdf">main PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/one.pdf">one PDF file</a>
+     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/title.pdf">title PDF file</a>
+     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/two.pdf">two PDF file</a>
+     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/TOC.tex">TOC raw TeX file</a>
+     6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/end.tex">end raw TeX file</a>
+     7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/main.tex">main raw TeX file</a>
+     8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/one.tex">one raw TeX file</a>
+     9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/title.tex">title raw TeX file</a>
+     10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/two.tex">two raw TeX file</a>
+     11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/SWbig.sty">SWbig TeX Style file</a>
+     12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/biggestprojectsofar/main.toc">main toc file</a>
+  - brozura/
+    - body/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/body.tex">body raw TeX file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/fialova.tex">fialova raw TeX file</a>
+       3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/hudba.tex">hudba raw TeX file</a>
+       4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/lava.tex">lava raw TeX file</a>
+       5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/mysl.tex">mysl raw TeX file</a>
+       6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/overthink.tex">overthink raw TeX file</a>
+       7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/sars.tex">sars raw TeX file</a>
+       8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/sinaj.tex">sinaj raw TeX file</a>
+       9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/sklo.tex">sklo raw TeX file</a>
+       10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/sliz.tex">sliz raw TeX file</a>
+       11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/body/spalnicky.tex">spalnicky raw TeX file</a>
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/main.pdf">main PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/end.tex">end raw TeX file</a>
+     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/frontmatter.tex">frontmatter raw TeX file</a>
+     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/main.tex">main raw TeX file</a>
+     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/kulhavy.bib">kulhavy TeX Bibliography file</a>
+     6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/brozura.tks">brozura tks file</a>
+     7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/main.bcf">main bcf file</a>
+     8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/SSOH/brozura/main.toc">main toc file</a>
+- UHK/
+  - firstsemester/
+    - math/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math/main.pdf">main PDF file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math/00title.tex">00title raw TeX file</a>
+       3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math/01funkce.tex">01funkce raw TeX file</a>
+       4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math/02limity.tex">02limity raw TeX file</a>
+       5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math/03vyroky.tex">03vyroky raw TeX file</a>
+       6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math/04derivace.tex">04derivace raw TeX file</a>
+       7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math/main.tex">main raw TeX file</a>
+    - miek/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/main.pdf">main PDF file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/00Apripravanatest.tex">00Apripravanatest raw TeX file</a>
+       3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/00title.tex">00title raw TeX file</a>
+       4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/01zaklady.tex">01zaklady raw TeX file</a>
+       5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/02poptavka_elasticita.tex">02poptavka_elasticita raw TeX file</a>
+       6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/03produkce_naklady.tex">03produkce_naklady raw TeX file</a>
+       7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/04trh_rovnovaha.tex">04trh_rovnovaha raw TeX file</a>
+       8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/05firma_dk.tex">05firma_dk raw TeX file</a>
+       9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/06monopol_a_trhy.tex">06monopol_a_trhy raw TeX file</a>
+       10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/07trh_vyrobni_faktory.tex">07trh_vyrobni_faktory raw TeX file</a>
+       11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/08externality_stat.tex">08externality_stat raw TeX file</a>
+       12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/09pripravanatest.tex">09pripravanatest raw TeX file</a>
+       13. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek/main.tex">main raw TeX file</a>
+    - uomo/
+       1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/uomo/dokumentace.pdf">dokumentace PDF file</a>
+       2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/uomo/dokumentace.tex">dokumentace raw TeX file</a>
+       3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/uomo/fifa 1.qea">fifa 1 qea file</a>
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/math_overview.sh">math_overview sh file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/UHK/firstsemester/miek_overview.sh">miek_overview sh file</a>
 - biggestprojectsofar/
   - CS/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Hamlet.pdf">Hamlet PDF file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/title.pdf">title PDF file</a>
-     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/1984.tex">1984 raw TeX file</a>
-     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/BigGatsby.tex">BigGatsby raw TeX file</a>
-     5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Bilanemoc.tex">Bilanemoc raw TeX file</a>
-     6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/DaVincisCode.tex">DaVincisCode raw TeX file</a>
-     7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Hamlet.tex">Hamlet raw TeX file</a>
-     8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/HarryPotter.tex">HarryPotter raw TeX file</a>
-     9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Havran.tex">Havran raw TeX file</a>
-     10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Hobbit.tex">Hobbit raw TeX file</a>
-     11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Inferno.tex">Inferno raw TeX file</a>
-     12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Jmenoruze.tex">Jmenoruze raw TeX file</a>
-     13. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Krysar.tex">Krysar raw TeX file</a>
-     14. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Kytice.tex">Kytice raw TeX file</a>
-     15. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/ObrazDorianaGraye.tex">ObrazDorianaGraye raw TeX file</a>
-     16. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/OliverTwist.tex">OliverTwist raw TeX file</a>
-     17. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Oselastin.tex">Oselastin raw TeX file</a>
-     18. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/OtecGoriot.tex">OtecGoriot raw TeX file</a>
-     19. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Potopa.tex">Potopa raw TeX file</a>
-     20. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Promena.tex">Promena raw TeX file</a>
-     21. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/RUR.tex">RUR raw TeX file</a>
-     22. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Revizor.tex">Revizor raw TeX file</a>
-     23. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/RomeoaJulie.tex">RomeoaJulie raw TeX file</a>
-     24. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/TOC.tex">TOC raw TeX file</a>
-     25. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/Zlocinatrest.tex">Zlocinatrest raw TeX file</a>
-     26. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/czech.tex">czech raw TeX file</a>
-     27. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/title.tex">title raw TeX file</a>
-     28. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/CS/czech.toc">czech toc file</a>
-  - EKO/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/EKO/ekonomie.tex">ekonomie raw TeX file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/EKO/title.tex">title raw TeX file</a>
-  - ENG/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/ENG/english.tex">english raw TeX file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/ENG/title.tex">title raw TeX file</a>
-  - MAT/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/MAT/matematika.tex">matematika raw TeX file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/MAT/title.tex">title raw TeX file</a>
-  - Other/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/Other/other.tex">other raw TeX file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/Other/title.tex">title raw TeX file</a>
-  - UCE/
-     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/UCE/title.tex">title raw TeX file</a>
-     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/UCE/ucetnictvi.tex">ucetnictvi raw TeX file</a>
-   1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/main.pdf">main PDF file</a>
-   2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/one.pdf">one PDF file</a>
-   3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/title.pdf">title PDF file</a>
-   4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/two.pdf">two PDF file</a>
-   5. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/TOC.tex">TOC raw TeX file</a>
-   6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/end.tex">end raw TeX file</a>
-   7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/main.tex">main raw TeX file</a>
-   8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/one.tex">one raw TeX file</a>
-   9. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/title.tex">title raw TeX file</a>
-   10. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/two.tex">two raw TeX file</a>
-   11. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/SWbig.sty">SWbig TeX Style file</a>
-   12. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/biggestprojectsofar/main.toc">main toc file</a>
 - others/
+  - Rhubarb/
+    - resources/
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/Rhubarb/main.pdf">main PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/Rhubarb/main.tex">main raw TeX file</a>
+     3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/Rhubarb/bubblecv.sty">bubblecv TeX Style file</a>
+     4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/Rhubarb/LICENSE">LICENSE LICENSE file</a>
+  - fuckme/
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/fuckme/fuckme.pdf">fuckme PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/fuckme/fuckme.tex">fuckme raw TeX file</a>
+  - loss/
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/loss/loss.pgf">loss pgf file</a>
   - multifiletryout/
      1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/multifiletryout/main.pdf">main PDF file</a>
      2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/multifiletryout/TOC.tex">TOC raw TeX file</a>
@@ -181,6 +376,13 @@ This repository contains my LaTeX notes and projects. Mostly for my own referenc
      6. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/multifiletryout/title.tex">title raw TeX file</a>
      7. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/multifiletryout/multifiledocument.sty">multifiledocument TeX Style file</a>
      8. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/multifiletryout/main.toc">main toc file</a>
+  - something/
+     1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/something/fuck.pdf">fuck PDF file</a>
+     2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/something/fuck.tex">fuck raw TeX file</a>
+   1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/2018jaro.pdf">2018jaro PDF file</a>
+   2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/jmena.pdf">jmena PDF file</a>
+   3. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/2018jaro.tex">2018jaro raw TeX file</a>
+   4. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/others/jmena.tex">jmena raw TeX file</a>
 - templates/
    1. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/templates/darkmode-s-bloky.pdf">darkmode-s-bloky PDF file</a>
    2. <a href="https://github.com/ScamanderWayne/WayneTeX/blob/main/templates/darkmode-s-bloky.tex">darkmode-s-bloky raw TeX file</a>

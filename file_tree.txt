@@ -1,0 +1,527 @@
+├── .gitattributes
+├── .gitignore
+├── .pre-commit-config.yaml
+├── AllFilesList.py
+├── CV/
+│   ├── CVdraft/
+│   │   ├── Waynik.png
+│   │   ├── Waynik2.jpg
+│   │   ├── Waynik2smol.jpg
+│   │   ├── draft.pdf
+│   │   ├── draft.tex
+│   │   ├── praxeemedis.pdf
+│   │   ├── simplehipstercv.cls
+│   │   └── simplehipstercv.sty
+│   ├── LiborHalikCV.maf
+│   ├── LiborHalikCV.mtc
+│   ├── LiborHalikCV.mtc0
+│   ├── LiborHalikCV.pdf
+│   ├── LiborHalikCV.tex
+│   ├── LiborHalikCV.toc
+│   ├── Waynik.png
+│   ├── Waynik2.jpg
+│   ├── Waynik2smol.jpg
+│   ├── Waynik3.jpg
+│   ├── Waynik3smol.jpg
+│   ├── praxeemedis.pdf
+│   ├── simplehipstercv.cls
+│   └── simplehipstercv.sty
+├── Czech/
+│   └── FGBook/
+│       ├── FGBook.aux
+│       ├── FGBook.fdb_latexmk
+│       ├── FGBook.fls
+│       ├── FGBook.log
+│       ├── FGBook.out
+│       └── FGBook.synctex.gz
+├── MyPackages/
+│   ├── README.md
+│   ├── sourcecontrol.py
+│   ├── waytex.sty
+│   └── wsloh.sty
+├── P2P.py
+├── PDFlist.py
+├── README.md
+├── SSOH/
+│   ├── Czech/
+│   │   ├── FGBook/
+│   │   │   ├── 1984.tex
+│   │   │   ├── FGBook.pdf
+│   │   │   ├── FGBook.tex
+│   │   │   ├── FGBook.toc
+│   │   │   ├── TOC.tex
+│   │   │   ├── doriangray.tex
+│   │   │   ├── godot.tex
+│   │   │   ├── hamlet.tex
+│   │   │   ├── havran.tex
+│   │   │   ├── hobit.tex
+│   │   │   ├── inferno.tex
+│   │   │   ├── krysar.tex
+│   │   │   ├── kytice.tex
+│   │   │   ├── letapodpsa.tex
+│   │   │   ├── maj.tex
+│   │   │   ├── nemoc.tex
+│   │   │   ├── oliwertwist.tex
+│   │   │   ├── otecgoriot.tex
+│   │   │   ├── potter.tex
+│   │   │   ├── promena.tex
+│   │   │   ├── revizor.tex
+│   │   │   ├── romeoajulie.tex
+│   │   │   ├── ruze.tex
+│   │   │   ├── spalovac.tex
+│   │   │   ├── srnci.tex
+│   │   │   ├── velkygatsby.tex
+│   │   │   ├── vincicode.tex
+│   │   │   ├── waytex.sty
+│   │   │   └── zlocinatrest.tex
+│   │   └── Sloh/
+│   │       ├── 1984inspiration/
+│   │       │   ├── 1984inspiration.pdf
+│   │       │   └── 1984inspiration.tex
+│   │       ├── 20240604/
+│   │       │   ├── 20240604.pdf
+│   │       │   └── 20240604.tex
+│   │       ├── DanVanoce2024/
+│   │       │   ├── ChatGPT/
+│   │       │   │   ├── chatgpt.pdf
+│   │       │   │   └── chatgpt.tex
+│   │       │   ├── Deepl/
+│   │       │   │   ├── deepl.pdf
+│   │       │   │   └── deepl.tex
+│   │       │   ├── hiswork.pdf
+│   │       │   └── hiswork.tex
+│   │       ├── Franz Kafka/
+│   │       │   ├── franzkafka.pdf
+│   │       │   ├── franzkafka.png
+│   │       │   └── franzkafka.tex
+│   │       ├── James Joyce/
+│   │       │   ├── jamesjoyce.pdf
+│   │       │   └── jamesjoyce.tex
+│   │       ├── OliwerTwist/
+│   │       │   ├── OliwerTwist.pdf
+│   │       │   └── OliwerTwist.tex
+│   │       ├── Prokrastinace/
+│   │       │   ├── Prokrastinace.pdf
+│   │       │   └── Prokrastinace.tex
+│   │       ├── WaltWhitman/
+│   │       │   ├── WaltWhitman.pdf
+│   │       │   └── WaltWhitman.tex
+│   │       ├── absurdnidramacekaninagodota/
+│   │       │   ├── absurdnidramacekaninagodota.pdf
+│   │       │   └── absurdnidramacekaninagodota.tex
+│   │       ├── analyzaharrypotter/
+│   │       │   ├── analyzaharrypotter.pdf
+│   │       │   └── analyzaharrypotter.tex
+│   │       ├── bezruc/
+│   │       │   ├── bezruc.pdf
+│   │       │   └── bezruc.tex
+│   │       ├── bulgakov/
+│   │       │   ├── bulgakov.pdf
+│   │       │   └── bulgakov.tex
+│   │       ├── cimrmani/
+│   │       │   ├── cimrmani.pdf
+│   │       │   └── cimrmani.tex
+│   │       ├── evropskaaamerickaproza/
+│   │       │   ├── evropskaaamerickaproza.pdf
+│   │       │   └── evropskaaamerickaproza.tex
+│   │       ├── havlicekpetrolej/
+│   │       │   ├── havlicekpetrolej.pdf
+│   │       │   └── havlicekpetrolej.tex
+│   │       ├── hlavacek/
+│   │       │   ├── hlavacek.pdf
+│   │       │   └── hlavacek.tex
+│   │       ├── hlavaxxii/
+│   │       │   ├── hlavaxxii.pdf
+│   │       │   └── hlavaxxii.tex
+│   │       ├── interview/
+│   │       │   ├── interview.pdf
+│   │       │   └── interview.tex
+│   │       ├── javsai/
+│   │       │   ├── javsai.pdf
+│   │       │   └── javsai.tex
+│   │       ├── killme/
+│   │       │   ├── killme.pdf
+│   │       │   └── killme.tex
+│   │       ├── knihajedar/
+│   │       │   ├── knihajedar.pdf
+│   │       │   └── knihajedar.tex
+│   │       ├── namesti/
+│   │       │   ├── namesti.pdf
+│   │       │   ├── namesti.png
+│   │       │   └── namesti.tex
+│   │       ├── otapavel/
+│   │       │   ├── otapavel.pdf
+│   │       │   └── otapavel.tex
+│   │       ├── pleshoror/
+│   │       │   ├── pleshoror.pdf
+│   │       │   └── pleshoror.tex
+│   │       ├── pokrok/
+│   │       │   ├── pokrok.pdf
+│   │       │   └── pokrok.tex
+│   │       ├── pratchett/
+│   │       │   ├── pratchett.pdf
+│   │       │   └── pratchett.tex
+│   │       ├── silneslabestranky/
+│   │       │   ├── silneslabestranky.pdf
+│   │       │   └── silneslabestranky.tex
+│   │       ├── topol/
+│   │       │   ├── topol.pdf
+│   │       │   └── topol.tex
+│   │       ├── vanoce2023/
+│   │       │   ├── vanoce2023.pdf
+│   │       │   └── vanoce2023.tex
+│   │       ├── vanoce2024/
+│   │       │   ├── vanoce2024.pdf
+│   │       │   └── vanoce2024.tex
+│   │       └── zdechlina/
+│   │           ├── zdechlina.pdf
+│   │           └── zdechlina.tex
+│   ├── CzechNew/
+│   │   ├── 00TOC.tex
+│   │   ├── 00tryout.tex
+│   │   ├── 01.01.tex
+│   │   ├── 01.02.tex
+│   │   ├── 01.tex
+│   │   ├── 02.01.tex
+│   │   ├── 02.02.tex
+│   │   ├── 02.03.tex
+│   │   ├── 02.04.tex
+│   │   ├── 02.05.tex
+│   │   ├── 02.06.tex
+│   │   ├── 02.tex
+│   │   ├── 03.01.tex
+│   │   ├── 03.02.tex
+│   │   ├── 03.03.tex
+│   │   ├── 03.04.tex
+│   │   ├── 03.05.tex
+│   │   ├── 03.06.tex
+│   │   ├── 03.tex
+│   │   ├── 04.01.tex
+│   │   ├── 04.02.tex
+│   │   ├── 04.03.tex
+│   │   ├── 04.04.tex
+│   │   ├── 04.05.tex
+│   │   ├── 04.06.tex
+│   │   ├── 04.tex
+│   │   ├── darkmode_literatura_halik.pdf
+│   │   ├── lightmode_literatura_halik.pdf
+│   │   ├── literature.pdf
+│   │   ├── literature.tex
+│   │   ├── literature.tks
+│   │   ├── literature.toc
+│   │   └── part1.tex
+│   ├── Economics/
+│   │   ├── 00TOC.tex
+│   │   ├── 01pojmy.tex
+│   │   ├── 02pojisteni.tex
+│   │   ├── 03management.tex
+│   │   ├── 04logistika.tex
+│   │   ├── 05korporace.tex
+│   │   ├── 06banky.tex
+│   │   ├── 07nhospodarstvi.tex
+│   │   ├── 08kapital.tex
+│   │   ├── 09majetek.tex
+│   │   ├── 1.1.png
+│   │   ├── 1.2.png
+│   │   ├── 10.1.png
+│   │   ├── 10.2.png
+│   │   ├── 10daneutrpeni.tex
+│   │   ├── 11.png
+│   │   ├── 11hpodniku.tex
+│   │   ├── 12.png
+│   │   ├── 12cp.tex
+│   │   ├── 13.png
+│   │   ├── 13pab.tex
+│   │   ├── 14.png
+│   │   ├── 14odmenymzda.tex
+│   │   ├── 15.png
+│   │   ├── 15marketmix.tex
+│   │   ├── 16.png
+│   │   ├── 16banksluzby.tex
+│   │   ├── 17.png
+│   │   ├── 17sos.tex
+│   │   ├── 18.png
+│   │   ├── 18moan.tex
+│   │   ├── 19.png
+│   │   ├── 19space.tex
+│   │   ├── 2.png
+│   │   ├── 20.png
+│   │   ├── 20vazpp.tex
+│   │   ├── 3.png
+│   │   ├── 4.png
+│   │   ├── 5.png
+│   │   ├── 6.1.png
+│   │   ├── 6.2.png
+│   │   ├── 7.png
+│   │   ├── 8.png
+│   │   ├── 9.png
+│   │   ├── TOC.png
+│   │   ├── cover.png
+│   │   ├── darkmode.pdf
+│   │   ├── ekobook.pdf
+│   │   ├── ekobook.tex
+│   │   ├── ekobook.toc
+│   │   ├── lightmode.pdf
+│   │   ├── loss.pgf
+│   │   └── session.tks
+│   ├── Math/
+│   │   └── Tryout/
+│   │       ├── 17gon.pdf
+│   │       ├── 17gon.tex
+│   │       ├── 76hodina.pdf
+│   │       ├── 76hodina.tex
+│   │       ├── fortinker.jpg
+│   │       ├── fortinker.pdf
+│   │       ├── fortinker.png
+│   │       ├── fortinker.tex
+│   │       ├── math-tryout.pdf
+│   │       ├── math-tryout.png
+│   │       ├── math-tryout.tex
+│   │       ├── math-vectors.pdf
+│   │       ├── math-vectors.tex
+│   │       ├── somethingsomethingmakkyfuckmylife.pdf
+│   │       ├── somethingsomethingmakkyfuckmylife.tex
+│   │       ├── standalone.pdf
+│   │       ├── standalone.png
+│   │       ├── standalone.tex
+│   │       ├── vectors-exam.pdf
+│   │       └── vectors-exam.tex
+│   ├── biggestprojectsofar/
+│   │   ├── CS/
+│   │   │   ├── 1984.tex
+│   │   │   ├── BigGatsby.tex
+│   │   │   ├── Bilanemoc.tex
+│   │   │   ├── DaVincisCode.tex
+│   │   │   ├── Hamlet.pdf
+│   │   │   ├── Hamlet.tex
+│   │   │   ├── HarryPotter.tex
+│   │   │   ├── Havran.tex
+│   │   │   ├── Hobbit.tex
+│   │   │   ├── Inferno.tex
+│   │   │   ├── Jmenoruze.tex
+│   │   │   ├── Krysar.tex
+│   │   │   ├── Kytice.tex
+│   │   │   ├── ObrazDorianaGraye.tex
+│   │   │   ├── OliverTwist.tex
+│   │   │   ├── Oselastin.tex
+│   │   │   ├── OtecGoriot.tex
+│   │   │   ├── Potopa.tex
+│   │   │   ├── Promena.tex
+│   │   │   ├── RUR.tex
+│   │   │   ├── Revizor.tex
+│   │   │   ├── RomeoaJulie.tex
+│   │   │   ├── TOC.tex
+│   │   │   ├── Zlocinatrest.tex
+│   │   │   ├── czech.tex
+│   │   │   ├── czech.toc
+│   │   │   ├── title.pdf
+│   │   │   └── title.tex
+│   │   ├── EKO/
+│   │   │   ├── ekonomie.tex
+│   │   │   └── title.tex
+│   │   ├── ENG/
+│   │   │   ├── english.tex
+│   │   │   └── title.tex
+│   │   ├── MAT/
+│   │   │   ├── matematika.tex
+│   │   │   └── title.tex
+│   │   ├── Other/
+│   │   │   ├── other.tex
+│   │   │   └── title.tex
+│   │   ├── SWbig.sty
+│   │   ├── TOC.tex
+│   │   ├── UCE/
+│   │   │   ├── title.tex
+│   │   │   └── ucetnictvi.tex
+│   │   ├── end.tex
+│   │   ├── main.pdf
+│   │   ├── main.tex
+│   │   ├── main.toc
+│   │   ├── one.pdf
+│   │   ├── one.tex
+│   │   ├── title.pdf
+│   │   ├── title.tex
+│   │   ├── titleimage.png
+│   │   ├── two.pdf
+│   │   └── two.tex
+│   └── brozura/
+│       ├── body/
+│       │   ├── body.tex
+│       │   ├── fialova.tex
+│       │   ├── hudba.tex
+│       │   ├── lava.png
+│       │   ├── lava.tex
+│       │   ├── mysl.png
+│       │   ├── mysl.tex
+│       │   ├── overthink.jpg
+│       │   ├── overthink.tex
+│       │   ├── sars.png
+│       │   ├── sars.tex
+│       │   ├── sinaj.tex
+│       │   ├── sinaj1.png
+│       │   ├── sinaj2.png
+│       │   ├── sklo.png
+│       │   ├── sklo.tex
+│       │   ├── sliz.png
+│       │   ├── sliz.tex
+│       │   ├── spalnicky.png
+│       │   └── spalnicky.tex
+│       ├── brozura.tks
+│       ├── end.tex
+│       ├── endmatter.jpg
+│       ├── frontmatter.jpg
+│       ├── frontmatter.tex
+│       ├── kulhavy.bib
+│       ├── main.bcf
+│       ├── main.pdf
+│       ├── main.tex
+│       └── main.toc
+├── ScriptRunner.py
+├── TreeFileListToREADME.py
+├── UHK/
+│   └── firstsemester/
+│       ├── math/
+│       │   ├── 00title.tex
+│       │   ├── 01funkce.tex
+│       │   ├── 02limity.tex
+│       │   ├── 03vyroky.tex
+│       │   ├── 04derivace.tex
+│       │   ├── main.pdf
+│       │   └── main.tex
+│       ├── math_overview.sh
+│       ├── math_overview.txt
+│       ├── miek/
+│       │   ├── 00Apripravanatest.tex
+│       │   ├── 00title.tex
+│       │   ├── 01zaklady.tex
+│       │   ├── 02poptavka_elasticita.tex
+│       │   ├── 03produkce_naklady.tex
+│       │   ├── 04trh_rovnovaha.tex
+│       │   ├── 05firma_dk.tex
+│       │   ├── 06monopol_a_trhy.tex
+│       │   ├── 07trh_vyrobni_faktory.tex
+│       │   ├── 08externality_stat.tex
+│       │   ├── 09pripravanatest.tex
+│       │   ├── main.pdf
+│       │   └── main.tex
+│       ├── miek_overview.sh
+│       ├── miek_overview.txt
+│       └── uomo/
+│           ├── dokumentace.aux
+│           ├── dokumentace.log
+│           ├── dokumentace.pdf
+│           ├── dokumentace.synctex.gz
+│           ├── dokumentace.tex
+│           ├── fifa 1.qea
+│           ├── scr1.png
+│           ├── scr2.png
+│           └── scr3.png
+├── biggestprojectsofar/
+│   ├── CS/
+│   │   ├── Hamlet.aux
+│   │   ├── Hamlet.log
+│   │   ├── Hamlet.out
+│   │   ├── Hamlet.synctex.gz
+│   │   ├── czech.aux
+│   │   ├── czech.log
+│   │   ├── czech.out
+│   │   ├── title.aux
+│   │   ├── title.log
+│   │   ├── title.out
+│   │   └── title.synctex.gz
+│   ├── main.aux
+│   ├── main.log
+│   ├── main.out
+│   ├── main.synctex.gz
+│   ├── one.aux
+│   ├── one.log
+│   ├── one.out
+│   ├── one.synctex.gz
+│   ├── title.aux
+│   ├── title.log
+│   ├── title.out
+│   ├── title.synctex.gz
+│   ├── two.aux
+│   ├── two.log
+│   ├── two.out
+│   └── two.synctex.gz
+├── breakpdf.py
+├── deletefiles.py
+├── mypackages.py
+├── others/
+│   ├── 2018jaro.pdf
+│   ├── 2018jaro.tex
+│   ├── Rhubarb/
+│   │   ├── LICENSE
+│   │   ├── bubblecv.sty
+│   │   ├── main.pdf
+│   │   ├── main.tex
+│   │   └── resources/
+│   │       ├── avatar.png
+│   │       ├── avatar_old.png
+│   │       ├── contact.png
+│   │       ├── cv.png
+│   │       ├── education.png
+│   │       ├── languages.png
+│   │       ├── person.png
+│   │       ├── publications.png
+│   │       ├── skills.png
+│   │       ├── summary.png
+│   │       ├── target.png
+│   │       └── work.png
+│   ├── fuckme/
+│   │   ├── fuckme.pdf
+│   │   └── fuckme.tex
+│   ├── jmena.pdf
+│   ├── jmena.tex
+│   ├── loss/
+│   │   └── loss.pgf
+│   ├── multifiletryout/
+│   │   ├── TOC.tex
+│   │   ├── end.tex
+│   │   ├── main.pdf
+│   │   ├── main.tex
+│   │   ├── main.toc
+│   │   ├── multifiledocument.sty
+│   │   ├── one.tex
+│   │   ├── title.tex
+│   │   └── titleimage.png
+│   └── something/
+│       ├── fuck.pdf
+│       └── fuck.tex
+├── pdf_list.txt
+├── pre-commit-4.0.1.pyz
+└── templates/
+    ├── darkmode-s-bloky.pdf
+    └── darkmode-s-bloky.tex
+
+
+
+File Extensions and Counts:
+.aux (9)
+.bcf (1)
+.bib (1)
+.cls (2)
+.fdb_latexmk (1)
+.fls (1)
+.gz (8)
+.jpg (10)
+.log (9)
+.maf (1)
+.md (2)
+.mtc (1)
+.mtc0 (1)
+.out (8)
+.pdf (69)
+.pgf (2)
+.png (57)
+.py (9)
+.pyz (1)
+.qea (1)
+.sh (2)
+.sty (8)
+.tex (204)
+.tks (3)
+.toc (8)
+.txt (3)
+.yaml (1)
